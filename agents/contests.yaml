@@ -1,34 +1,34 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-11-30T17:44:56.486Z
+# lastWatch: 2026-12-01T00:57:00.178Z
 contests:
   - at: 2026-11-18T14:46:49.561Z
     type: devpost-auto
-    title: Build with AI - PICO Space Program
-    url: https://pico-space-program.devpost.com/
+    title: "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026"
+    url: https://cloud9.devpost.com/
     ongoing: true
     period:
-      en: Nov 18, 2026 - Feb 01, 2027
-      ja: Nov 18, 2026 - Feb 01, 2027
-      zh: Nov 18, 2026 - Feb 01, 2027
-    sourceNote: Devpost auto · prize~50000 · score 115 · XR Bootcamp
+      en: Nov 17, 2026 - Jan 12, 2027
+      ja: Nov 17, 2026 - Jan 12, 2027
+      zh: Nov 17, 2026 - Jan 12, 2027
+    sourceNote: Devpost auto · prize~25000 · score 115 · Cloud9
+    auto: true
+    joinScore: 115
+    prizeHint: 25000
+    submitUrl: https://cloud9.devpost.com/challenges/start_a_submission
+  - at: 2026-11-02T21:22:11.062Z
+    type: devpost-auto
+    title: QNX Global Hackathon
+    url: https://qnx.devpost.com/
+    ongoing: true
+    period:
+      en: Nov 02 - Dec 15, 2026
+      ja: Nov 02 - Dec 15, 2026
+      zh: Nov 02 - Dec 15, 2026
+    sourceNote: Devpost auto · prize~50000 · score 115 · QNX
     auto: true
     joinScore: 115
     prizeHint: 50000
-    submitUrl: https://pico-space-program.devpost.com/challenges/start_a_submission
-  - at: 2026-11-02T21:22:11.062Z
-    type: devpost-auto
-    title: AWS MSP AI Hackathon
-    url: https://aws-agentic-msp.devpost.com/
-    ongoing: true
-    period:
-      en: Nov 02 - Dec 11, 2026
-      ja: Nov 02 - Dec 11, 2026
-      zh: Nov 02 - Dec 11, 2026
-    sourceNote: Devpost auto · prize~64000 · score 115 · AWS
-    auto: true
-    joinScore: 115
-    prizeHint: 64000
-    submitUrl: https://aws-agentic-msp.devpost.com/challenges/start_a_submission
+    submitUrl: https://qnx.devpost.com/challenges/start_a_submission
   - at: 2026-10-23T10:41:44.605Z
     type: devpost-auto
     title: UGREEN Hackathon 2026 on AI NAS
@@ -73,18 +73,18 @@ contests:
     submitUrl: https://datahub.devpost.com/challenges/start_a_submission
   - at: 2026-11-18T14:46:49.561Z
     type: devpost-auto
-    title: "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026"
-    url: https://cloud9.devpost.com/
+    title: Build with AI - PICO Space Program
+    url: https://pico-space-program.devpost.com/
     ongoing: true
     period:
-      en: Nov 17, 2026 - Jan 12, 2027
-      ja: Nov 17, 2026 - Jan 12, 2027
-      zh: Nov 17, 2026 - Jan 12, 2027
-    sourceNote: Devpost auto · prize~25000 · score 110 · Cloud9
+      en: Nov 18, 2026 - Feb 01, 2027
+      ja: Nov 18, 2026 - Feb 01, 2027
+      zh: Nov 18, 2026 - Feb 01, 2027
+    sourceNote: Devpost auto · prize~50000 · score 110 · XR Bootcamp
     auto: true
     joinScore: 110
-    prizeHint: 25000
-    submitUrl: https://cloud9.devpost.com/challenges/start_a_submission
+    prizeHint: 50000
+    submitUrl: https://pico-space-program.devpost.com/challenges/start_a_submission
   - at: 2026-11-12T14:14:09.188Z
     type: devpost-auto
     title: "#BuildHybridAI 2026"
@@ -129,18 +129,18 @@ contests:
     submitUrl: https://ctrl-v-hackathon-31831.devpost.com/challenges/start_a_submission
   - at: 2026-11-02T21:22:11.062Z
     type: devpost-auto
-    title: QNX Global Hackathon
-    url: https://qnx.devpost.com/
+    title: AWS MSP AI Hackathon
+    url: https://aws-agentic-msp.devpost.com/
     ongoing: true
     period:
-      en: Nov 02 - Dec 15, 2026
-      ja: Nov 02 - Dec 15, 2026
-      zh: Nov 02 - Dec 15, 2026
-    sourceNote: Devpost auto · prize~50000 · score 110 · QNX
+      en: Nov 02 - Dec 11, 2026
+      ja: Nov 02 - Dec 11, 2026
+      zh: Nov 02 - Dec 11, 2026
+    sourceNote: Devpost auto · prize~64000 · score 110 · AWS
     auto: true
     joinScore: 110
-    prizeHint: 50000
-    submitUrl: https://qnx.devpost.com/challenges/start_a_submission
+    prizeHint: 64000
+    submitUrl: https://aws-agentic-msp.devpost.com/challenges/start_a_submission
   - at: 2026-10-24T09:58:16.287Z
     type: devpost-auto
     title: Codex x TwitchCon Hackathon
@@ -505,6 +505,20 @@ contests:
     joinScore: 110
     prizeHint: 35785
     submitUrl: https://volthacks.devpost.com/challenges/start_a_submission
+  - at: 2026-11-30T17:44:56.452Z
+    type: devpost-auto
+    title: Reddit’s Game of the Day Hackathon
+    url: https://redditgameofday2026.devpost.com/
+    ongoing: true
+    period:
+      en: Nov 11 - Dec 08, 2026
+      ja: Nov 11 - Dec 08, 2026
+      zh: Nov 11 - Dec 08, 2026
+    sourceNote: Devpost auto · prize~35000 · score 103 · reddit
+    auto: true
+    joinScore: 103
+    prizeHint: 35000
+    submitUrl: https://redditgameofday2026.devpost.com/challenges/start_a_submission
   - at: 2026-10-26T18:11:35.617Z
     type: devpost-auto
     title: YouCam API Skin AI & eCommerce VTO Hackathon
@@ -547,24 +561,10 @@ contests:
     joinScore: 103
     prizeHint: 6000
     submitUrl: https://youcam-api.devpost.com/challenges/start_a_submission
-  - at: 2026-11-30T17:44:56.452Z
-    type: devpost-auto
-    title: Reddit’s Game of the Day Hackathon
-    url: https://redditgameofday2026.devpost.com/
-    ongoing: true
-    period:
-      en: Nov 11 - Dec 08, 2026
-      ja: Nov 11 - Dec 08, 2026
-      zh: Nov 11 - Dec 08, 2026
-    sourceNote: Devpost auto · prize~35000 · score 98 · reddit
-    auto: true
-    joinScore: 98
-    prizeHint: 35000
-    submitUrl: https://redditgameofday2026.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-11-30T17:44:56.486Z
+  lastWatch: 2026-12-01T00:57:00.178Z
   source: devpost-auto+manual
   added: 43
-  updated: 6
-  scanned: 53
+  updated: 5
+  scanned: 50
   kept: 40
