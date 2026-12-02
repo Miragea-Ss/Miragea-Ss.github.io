@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:57:00.191Z",
+  "generatedAt": "2026-12-02T00:41:36.023Z",
   "policy": {
     "en": "Auto-watch finds & ranks. Human approves join. Prize KYC is manual.",
     "ja": "自動監視で発見・採点。参加登録は人間が承認。賞金の本人確認は手動。",
@@ -87,25 +87,9 @@
       "status": "recommended"
     },
     {
-      "title": "Build with AI - PICO Space Program",
-      "url": "https://pico-space-program.devpost.com/",
-      "submitUrl": "https://pico-space-program.devpost.com/challenges/start_a_submission",
-      "joinScore": 110,
-      "prizeHint": 50000,
-      "reason": "Meaningful prize + AI/creative fit",
-      "nextSteps": [
-        "1. Open submitUrl and confirm eligibility (region, team size, theme).",
-        "2. Register with Miragea/Eliora identity (Devpost account).",
-        "3. Draft entry with Infinite Canvas / ComfyUI / GeekSpell brand edge.",
-        "4. Export stills + 30–90s demo from Eliora pipelines.",
-        "5. Submit before deadline; track in publish-manifest after ship."
-      ],
-      "status": "recommended"
-    },
-    {
-      "title": "#BuildHybridAI 2026",
-      "url": "https://firebasehybridaihackathon.devpost.com/",
-      "submitUrl": "https://firebasehybridaihackathon.devpost.com/challenges/start_a_submission",
+      "title": "Twilio Voice AI Hackathon",
+      "url": "https://twilio.devpost.com/",
+      "submitUrl": "https://twilio.devpost.com/challenges/start_a_submission",
       "joinScore": 110,
       "prizeHint": 30000,
       "reason": "Meaningful prize + AI/creative fit",
@@ -119,11 +103,27 @@
       "status": "recommended"
     },
     {
-      "title": "HackTheFashion Global'26",
-      "url": "https://hackthefashion-global26.devpost.com/",
-      "submitUrl": "https://hackthefashion-global26.devpost.com/challenges/start_a_submission",
+      "title": "Zyrelyx Global AI Hackathon",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "submitUrl": "https://zyrelyx-global-ai-hackathon.devpost.com/challenges/start_a_submission",
       "joinScore": 110,
-      "prizeHint": 45000,
+      "prizeHint": 15000,
+      "reason": "Meaningful prize + AI/creative fit",
+      "nextSteps": [
+        "1. Open submitUrl and confirm eligibility (region, team size, theme).",
+        "2. Register with Miragea/Eliora identity (Devpost account).",
+        "3. Draft entry with Infinite Canvas / ComfyUI / GeekSpell brand edge.",
+        "4. Export stills + 30–90s demo from Eliora pipelines.",
+        "5. Submit before deadline; track in publish-manifest after ship."
+      ],
+      "status": "recommended"
+    },
+    {
+      "title": "Build with AI - PICO Space Program",
+      "url": "https://pico-space-program.devpost.com/",
+      "submitUrl": "https://pico-space-program.devpost.com/challenges/start_a_submission",
+      "joinScore": 110,
+      "prizeHint": 50000,
       "reason": "Meaningful prize + AI/creative fit",
       "nextSteps": [
         "1. Open submitUrl and confirm eligibility (region, team size, theme).",

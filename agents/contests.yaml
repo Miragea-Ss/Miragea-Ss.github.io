@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-01T00:57:00.178Z
+# lastWatch: 2026-12-02T00:41:36.017Z
 contests:
   - at: 2026-11-18T14:46:49.561Z
     type: devpost-auto
@@ -71,6 +71,34 @@ contests:
     joinScore: 115
     prizeHint: 20500
     submitUrl: https://datahub.devpost.com/challenges/start_a_submission
+  - at: 2026-12-02T00:41:35.998Z
+    type: devpost-auto
+    title: Twilio Voice AI Hackathon
+    url: https://twilio.devpost.com/
+    ongoing: true
+    period:
+      en: Dec 01, 2026 - Jan 25, 2027
+      ja: Dec 01, 2026 - Jan 25, 2027
+      zh: Dec 01, 2026 - Jan 25, 2027
+    sourceNote: Devpost auto · prize~30000 · score 110 · Twilio
+    auto: true
+    joinScore: 110
+    prizeHint: 30000
+    submitUrl: https://twilio.devpost.com/challenges/start_a_submission
+  - at: 2026-12-02T00:41:35.998Z
+    type: devpost-auto
+    title: Zyrelyx Global AI Hackathon
+    url: https://zyrelyx-global-ai-hackathon.devpost.com/
+    ongoing: true
+    period:
+      en: Dec 01 - 07, 2026
+      ja: Dec 01 - 07, 2026
+      zh: Dec 01 - 07, 2026
+    sourceNote: Devpost auto · prize~15000 · score 110 · Zyrelyx
+    auto: true
+    joinScore: 110
+    prizeHint: 15000
+    submitUrl: https://zyrelyx-global-ai-hackathon.devpost.com/challenges/start_a_submission
   - at: 2026-11-18T14:46:49.561Z
     type: devpost-auto
     title: Build with AI - PICO Space Program
@@ -533,38 +561,10 @@ contests:
     joinScore: 103
     prizeHint: 6000
     submitUrl: https://youcam-api-skin-ai-ecommerce.devpost.com/challenges/start_a_submission
-  - at: 2026-07-09T18:41:49.379Z
-    type: devpost-auto
-    title: Reddit’s Games with a Hook Hackathon
-    url: https://redditgameswithahook.devpost.com/
-    ongoing: true
-    period:
-      en: Jun 17 - Jul 15, 2026
-      ja: Jun 17 - Jul 15, 2026
-      zh: Jun 17 - Jul 15, 2026
-    sourceNote: Devpost auto · prize~40000 · score 103 · reddit
-    auto: true
-    joinScore: 103
-    prizeHint: 40000
-    submitUrl: https://redditgameswithahook.devpost.com/challenges/start_a_submission
-  - at: 2026-07-09T18:41:49.379Z
-    type: devpost-auto
-    title: "YouCam API Skin AI & Apparel VTO Hackathon "
-    url: https://youcam-api.devpost.com/
-    ongoing: true
-    period:
-      en: Jul 06 - Aug 17, 2026
-      ja: Jul 06 - Aug 17, 2026
-      zh: Jul 06 - Aug 17, 2026
-    sourceNote: Devpost auto · prize~6000 · score 103 · Perfect Corp
-    auto: true
-    joinScore: 103
-    prizeHint: 6000
-    submitUrl: https://youcam-api.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-01T00:57:00.178Z
+  lastWatch: 2026-12-02T00:41:36.017Z
   source: devpost-auto+manual
-  added: 43
+  added: 42
   updated: 5
-  scanned: 50
+  scanned: 49
   kept: 40
