@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-02T00:41:36.017Z
+# lastWatch: 2026-12-03T05:53:02.266Z
 contests:
   - at: 2026-11-18T14:46:49.561Z
     type: devpost-auto
@@ -562,9 +562,9 @@ contests:
     prizeHint: 6000
     submitUrl: https://youcam-api-skin-ai-ecommerce.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-02T00:41:36.017Z
+  lastWatch: 2026-12-03T05:53:02.266Z
   source: devpost-auto+manual
-  added: 42
-  updated: 5
+  added: 39
+  updated: 7
   scanned: 49
   kept: 40
