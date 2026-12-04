@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:53:02.275Z",
+  "generatedAt": "2026-12-04T06:33:55.903Z",
   "policy": {
     "en": "Auto-watch finds & ranks. Human approves join. Prize KYC is manual.",
     "ja": "自動監視で発見・採点。参加登録は人間が承認。賞金の本人確認は手動。",
@@ -123,7 +123,7 @@
       "url": "https://pico-space-program.devpost.com/",
       "submitUrl": "https://pico-space-program.devpost.com/challenges/start_a_submission",
       "joinScore": 110,
-      "prizeHint": 50000,
+      "prizeHint": 51000,
       "reason": "Meaningful prize + AI/creative fit",
       "nextSteps": [
         "1. Open submitUrl and confirm eligibility (region, team size, theme).",

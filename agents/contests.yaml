@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-03T05:53:02.266Z
+# lastWatch: 2026-12-04T06:33:55.893Z
 contests:
   - at: 2026-11-18T14:46:49.561Z
     type: devpost-auto
@@ -108,10 +108,10 @@ contests:
       en: Nov 18, 2026 - Feb 01, 2027
       ja: Nov 18, 2026 - Feb 01, 2027
       zh: Nov 18, 2026 - Feb 01, 2027
-    sourceNote: Devpost auto · prize~50000 · score 110 · XR Bootcamp
+    sourceNote: Devpost auto · prize~51000 · score 110 · XR Bootcamp
     auto: true
     joinScore: 110
-    prizeHint: 50000
+    prizeHint: 51000
     submitUrl: https://pico-space-program.devpost.com/challenges/start_a_submission
   - at: 2026-11-12T14:14:09.188Z
     type: devpost-auto
@@ -562,9 +562,9 @@ contests:
     prizeHint: 6000
     submitUrl: https://youcam-api-skin-ai-ecommerce.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-03T05:53:02.266Z
+  lastWatch: 2026-12-04T06:33:55.893Z
   source: devpost-auto+manual
-  added: 39
+  added: 42
   updated: 7
-  scanned: 49
+  scanned: 51
   kept: 40
