@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-05T14:53:20.576Z
+# lastWatch: 2026-12-06T14:51:53.662Z
 contests:
   - at: 2026-11-18T14:46:49.561Z
     type: devpost-auto
@@ -91,9 +91,9 @@ contests:
     url: https://zyrelyx-global-ai-hackathon.devpost.com/
     ongoing: true
     period:
-      en: Dec 01 - 07, 2026
-      ja: Dec 01 - 07, 2026
-      zh: Dec 01 - 07, 2026
+      en: Dec 01 - 31, 2026
+      ja: Dec 01 - 31, 2026
+      zh: Dec 01 - 31, 2026
     sourceNote: Devpost auto · prize~15000 · score 110 · Zyrelyx
     auto: true
     joinScore: 110
@@ -562,9 +562,9 @@ contests:
     prizeHint: 6000
     submitUrl: https://youcam-api-skin-ai-ecommerce.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-05T14:53:20.576Z
+  lastWatch: 2026-12-06T14:51:53.662Z
   source: devpost-auto+manual
-  added: 45
+  added: 46
   updated: 7
-  scanned: 56
+  scanned: 57
   kept: 40

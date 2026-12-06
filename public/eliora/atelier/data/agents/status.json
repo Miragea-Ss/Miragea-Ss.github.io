@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T14:53:20.656Z",
+  "generatedAt": "2026-12-06T14:51:53.726Z",
   "agents": {
     "campaign-watcher": {
       "status": "active",
-      "lastRun": "2026-12-05T14:53:20.576Z",
+      "lastRun": "2026-12-06T14:51:53.662Z",
       "summary": {
         "en": "40 open · 40 join-worthy · auto-watch",
         "ja": "募集中40件 · 参加推奨40件 · 自動監視",
@@ -94,9 +94,9 @@
           "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
           "ongoing": true,
           "period": {
-            "en": "Dec 01 - 07, 2026",
-            "ja": "Dec 01 - 07, 2026",
-            "zh": "Dec 01 - 07, 2026"
+            "en": "Dec 01 - 31, 2026",
+            "ja": "Dec 01 - 31, 2026",
+            "zh": "Dec 01 - 31, 2026"
           }
         },
         {
