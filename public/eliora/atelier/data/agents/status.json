@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T14:51:53.726Z",
+  "generatedAt": "2026-12-07T17:51:49.826Z",
   "agents": {
     "campaign-watcher": {
       "status": "active",
-      "lastRun": "2026-12-06T14:51:53.662Z",
+      "lastRun": "2026-12-07T17:51:49.765Z",
       "summary": {
         "en": "40 open · 40 join-worthy · auto-watch",
         "ja": "募集中40件 · 参加推奨40件 · 自動監視",
