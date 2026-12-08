@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:51:49.772Z",
+  "generatedAt": "2026-12-08T01:12:57.746Z",
   "policy": {
     "en": "Auto-watch finds & ranks. Human approves join. Prize KYC is manual.",
     "ja": "自動監視で発見・採点。参加登録は人間が承認。賞金の本人確認は手動。",
@@ -7,11 +7,11 @@
   },
   "recommended": [
     {
-      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
-      "url": "https://cloud9.devpost.com/",
-      "submitUrl": "https://cloud9.devpost.com/challenges/start_a_submission",
+      "title": "Twilio Voice AI Hackathon",
+      "url": "https://twilio.devpost.com/",
+      "submitUrl": "https://twilio.devpost.com/challenges/start_a_submission",
       "joinScore": 115,
-      "prizeHint": 25000,
+      "prizeHint": 30000,
       "reason": "Meaningful prize + AI/creative fit",
       "nextSteps": [
         "1. Open submitUrl and confirm eligibility (region, team size, theme).",
@@ -23,11 +23,11 @@
       "status": "recommended"
     },
     {
-      "title": "QNX Global Hackathon",
-      "url": "https://qnx.devpost.com/",
-      "submitUrl": "https://qnx.devpost.com/challenges/start_a_submission",
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "url": "https://cloud9.devpost.com/",
+      "submitUrl": "https://cloud9.devpost.com/challenges/start_a_submission",
       "joinScore": 115,
-      "prizeHint": 50000,
+      "prizeHint": 25000,
       "reason": "Meaningful prize + AI/creative fit",
       "nextSteps": [
         "1. Open submitUrl and confirm eligibility (region, team size, theme).",
@@ -87,22 +87,6 @@
       "status": "recommended"
     },
     {
-      "title": "Twilio Voice AI Hackathon",
-      "url": "https://twilio.devpost.com/",
-      "submitUrl": "https://twilio.devpost.com/challenges/start_a_submission",
-      "joinScore": 110,
-      "prizeHint": 30000,
-      "reason": "Meaningful prize + AI/creative fit",
-      "nextSteps": [
-        "1. Open submitUrl and confirm eligibility (region, team size, theme).",
-        "2. Register with Miragea/Eliora identity (Devpost account).",
-        "3. Draft entry with Infinite Canvas / ComfyUI / GeekSpell brand edge.",
-        "4. Export stills + 30–90s demo from Eliora pipelines.",
-        "5. Submit before deadline; track in publish-manifest after ship."
-      ],
-      "status": "recommended"
-    },
-    {
       "title": "Zyrelyx Global AI Hackathon",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "submitUrl": "https://zyrelyx-global-ai-hackathon.devpost.com/challenges/start_a_submission",
@@ -124,6 +108,22 @@
       "submitUrl": "https://pico-space-program.devpost.com/challenges/start_a_submission",
       "joinScore": 110,
       "prizeHint": 51000,
+      "reason": "Meaningful prize + AI/creative fit",
+      "nextSteps": [
+        "1. Open submitUrl and confirm eligibility (region, team size, theme).",
+        "2. Register with Miragea/Eliora identity (Devpost account).",
+        "3. Draft entry with Infinite Canvas / ComfyUI / GeekSpell brand edge.",
+        "4. Export stills + 30–90s demo from Eliora pipelines.",
+        "5. Submit before deadline; track in publish-manifest after ship."
+      ],
+      "status": "recommended"
+    },
+    {
+      "title": "#BuildHybridAI 2026",
+      "url": "https://firebasehybridaihackathon.devpost.com/",
+      "submitUrl": "https://firebasehybridaihackathon.devpost.com/challenges/start_a_submission",
+      "joinScore": 110,
+      "prizeHint": 30000,
       "reason": "Meaningful prize + AI/creative fit",
       "nextSteps": [
         "1. Open submitUrl and confirm eligibility (region, team size, theme).",

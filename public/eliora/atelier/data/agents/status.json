@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T17:51:49.826Z",
+  "generatedAt": "2026-12-08T01:12:57.821Z",
   "agents": {
     "campaign-watcher": {
       "status": "active",
-      "lastRun": "2026-12-07T17:51:49.765Z",
+      "lastRun": "2026-12-08T01:12:57.734Z",
       "summary": {
         "en": "40 open · 40 join-worthy · auto-watch",
         "ja": "募集中40件 · 参加推奨40件 · 自動監視",
@@ -16,6 +16,18 @@
       },
       "events": [
         {
+          "at": "2026-12-02T00:41:35.998Z",
+          "type": "devpost-auto",
+          "title": "★ JOIN? (115) Twilio Voice AI Hackathon",
+          "url": "https://twilio.devpost.com/",
+          "ongoing": true,
+          "period": {
+            "en": "Dec 01, 2026 - Jan 25, 2027",
+            "ja": "Dec 01, 2026 - Jan 25, 2027",
+            "zh": "Dec 01, 2026 - Jan 25, 2027"
+          }
+        },
+        {
           "at": "2026-11-18T14:46:49.561Z",
           "type": "devpost-auto",
           "title": "★ JOIN? (115) Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
@@ -25,18 +37,6 @@
             "en": "Nov 17, 2026 - Jan 12, 2027",
             "ja": "Nov 17, 2026 - Jan 12, 2027",
             "zh": "Nov 17, 2026 - Jan 12, 2027"
-          }
-        },
-        {
-          "at": "2026-11-02T21:22:11.062Z",
-          "type": "devpost-auto",
-          "title": "★ JOIN? (115) QNX Global Hackathon",
-          "url": "https://qnx.devpost.com/",
-          "ongoing": true,
-          "period": {
-            "en": "Nov 02 - Dec 15, 2026",
-            "ja": "Nov 02 - Dec 15, 2026",
-            "zh": "Nov 02 - Dec 15, 2026"
           }
         },
         {
@@ -73,18 +73,6 @@
             "en": "Jul 06 - Aug 10, 2026",
             "ja": "Jul 06 - Aug 10, 2026",
             "zh": "Jul 06 - Aug 10, 2026"
-          }
-        },
-        {
-          "at": "2026-12-02T00:41:35.998Z",
-          "type": "devpost-auto",
-          "title": "★ JOIN? (110) Twilio Voice AI Hackathon",
-          "url": "https://twilio.devpost.com/",
-          "ongoing": true,
-          "period": {
-            "en": "Dec 01, 2026 - Jan 25, 2027",
-            "ja": "Dec 01, 2026 - Jan 25, 2027",
-            "zh": "Dec 01, 2026 - Jan 25, 2027"
           }
         },
         {
@@ -133,6 +121,18 @@
             "en": "Nov 06 - 25, 2026",
             "ja": "Nov 06 - 25, 2026",
             "zh": "Nov 06 - 25, 2026"
+          }
+        },
+        {
+          "at": "2026-11-06T13:25:59.476Z",
+          "type": "devpost-auto",
+          "title": "★ JOIN? (110) Ctrl+V Hackathon",
+          "url": "https://ctrl-v-hackathon-31831.devpost.com/",
+          "ongoing": true,
+          "period": {
+            "en": "Nov 06 - 10, 2026",
+            "ja": "Nov 06 - 10, 2026",
+            "zh": "Nov 06 - 10, 2026"
           }
         }
       ]

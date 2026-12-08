@@ -1,6 +1,20 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-07T17:51:49.765Z
+# lastWatch: 2026-12-08T01:12:57.734Z
 contests:
+  - at: 2026-12-02T00:41:35.998Z
+    type: devpost-auto
+    title: Twilio Voice AI Hackathon
+    url: https://twilio.devpost.com/
+    ongoing: true
+    period:
+      en: Dec 01, 2026 - Jan 25, 2027
+      ja: Dec 01, 2026 - Jan 25, 2027
+      zh: Dec 01, 2026 - Jan 25, 2027
+    sourceNote: Devpost auto · prize~30000 · score 115 · Twilio
+    auto: true
+    joinScore: 115
+    prizeHint: 30000
+    submitUrl: https://twilio.devpost.com/challenges/start_a_submission
   - at: 2026-11-18T14:46:49.561Z
     type: devpost-auto
     title: "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026"
@@ -15,20 +29,6 @@ contests:
     joinScore: 115
     prizeHint: 25000
     submitUrl: https://cloud9.devpost.com/challenges/start_a_submission
-  - at: 2026-11-02T21:22:11.062Z
-    type: devpost-auto
-    title: QNX Global Hackathon
-    url: https://qnx.devpost.com/
-    ongoing: true
-    period:
-      en: Nov 02 - Dec 15, 2026
-      ja: Nov 02 - Dec 15, 2026
-      zh: Nov 02 - Dec 15, 2026
-    sourceNote: Devpost auto · prize~50000 · score 115 · QNX
-    auto: true
-    joinScore: 115
-    prizeHint: 50000
-    submitUrl: https://qnx.devpost.com/challenges/start_a_submission
   - at: 2026-10-23T10:41:44.605Z
     type: devpost-auto
     title: UGREEN Hackathon 2026 on AI NAS
@@ -71,20 +71,6 @@ contests:
     joinScore: 115
     prizeHint: 20500
     submitUrl: https://datahub.devpost.com/challenges/start_a_submission
-  - at: 2026-12-02T00:41:35.998Z
-    type: devpost-auto
-    title: Twilio Voice AI Hackathon
-    url: https://twilio.devpost.com/
-    ongoing: true
-    period:
-      en: Dec 01, 2026 - Jan 25, 2027
-      ja: Dec 01, 2026 - Jan 25, 2027
-      zh: Dec 01, 2026 - Jan 25, 2027
-    sourceNote: Devpost auto · prize~30000 · score 110 · Twilio
-    auto: true
-    joinScore: 110
-    prizeHint: 30000
-    submitUrl: https://twilio.devpost.com/challenges/start_a_submission
   - at: 2026-12-02T00:41:35.998Z
     type: devpost-auto
     title: Zyrelyx Global AI Hackathon
@@ -155,6 +141,20 @@ contests:
     joinScore: 110
     prizeHint: 28000
     submitUrl: https://ctrl-v-hackathon-31831.devpost.com/challenges/start_a_submission
+  - at: 2026-11-02T21:22:11.062Z
+    type: devpost-auto
+    title: QNX Global Hackathon
+    url: https://qnx.devpost.com/
+    ongoing: true
+    period:
+      en: Nov 02 - Dec 15, 2026
+      ja: Nov 02 - Dec 15, 2026
+      zh: Nov 02 - Dec 15, 2026
+    sourceNote: Devpost auto · prize~50000 · score 110 · QNX
+    auto: true
+    joinScore: 110
+    prizeHint: 50000
+    submitUrl: https://qnx.devpost.com/challenges/start_a_submission
   - at: 2026-11-02T21:22:11.062Z
     type: devpost-auto
     title: AWS MSP AI Hackathon
@@ -533,20 +533,6 @@ contests:
     joinScore: 110
     prizeHint: 35785
     submitUrl: https://volthacks.devpost.com/challenges/start_a_submission
-  - at: 2026-11-30T17:44:56.452Z
-    type: devpost-auto
-    title: Reddit’s Game of the Day Hackathon
-    url: https://redditgameofday2026.devpost.com/
-    ongoing: true
-    period:
-      en: Nov 11 - Dec 08, 2026
-      ja: Nov 11 - Dec 08, 2026
-      zh: Nov 11 - Dec 08, 2026
-    sourceNote: Devpost auto · prize~35000 · score 103 · reddit
-    auto: true
-    joinScore: 103
-    prizeHint: 35000
-    submitUrl: https://redditgameofday2026.devpost.com/challenges/start_a_submission
   - at: 2026-10-26T18:11:35.617Z
     type: devpost-auto
     title: YouCam API Skin AI & eCommerce VTO Hackathon
@@ -561,10 +547,24 @@ contests:
     joinScore: 103
     prizeHint: 6000
     submitUrl: https://youcam-api-skin-ai-ecommerce.devpost.com/challenges/start_a_submission
+  - at: 2026-12-08T01:12:57.702Z
+    type: devpost-auto
+    title: "Hackstead: Winterfest"
+    url: https://hackstead.devpost.com/
+    ongoing: true
+    period:
+      en: Dec 06 - 20, 2026
+      ja: Dec 06 - 20, 2026
+      zh: Dec 06 - 20, 2026
+    sourceNote: Devpost auto · prize~2930 · score 98 · Hackstead
+    auto: true
+    joinScore: 98
+    prizeHint: 2930
+    submitUrl: https://hackstead.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-07T17:51:49.765Z
+  lastWatch: 2026-12-08T01:12:57.734Z
   source: devpost-auto+manual
-  added: 45
+  added: 43
   updated: 7
-  scanned: 56
+  scanned: 53
   kept: 40
