@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-10T21:36:23.706Z
+# lastWatch: 2026-12-11T22:39:07.746Z
 contests:
   - at: 2026-12-02T00:41:35.998Z
     type: devpost-auto
@@ -547,24 +547,24 @@ contests:
     joinScore: 103
     prizeHint: 6000
     submitUrl: https://youcam-api-skin-ai-ecommerce.devpost.com/challenges/start_a_submission
-  - at: 2026-12-10T21:36:23.667Z
+  - at: 2026-12-11T22:39:07.724Z
     type: devpost-auto
-    title: CSAI RESEARCH | WINTER 26
-    url: https://csai-research-winter-26.devpost.com/
+    title: HackTheFashion Global'26
+    url: https://hackthefashion-global-26.devpost.com/
     ongoing: true
     period:
       en: Dec 08 - 31, 2026
       ja: Dec 08 - 31, 2026
       zh: Dec 08 - 31, 2026
-    sourceNote: Devpost auto · prize~1000 · score 98 · Cal Poly San Luis Obispo
+    sourceNote: Devpost auto · prize~5000 · score 98 · AI SKILLS LAB KIET
     auto: true
     joinScore: 98
-    prizeHint: 1000
-    submitUrl: https://csai-research-winter-26.devpost.com/challenges/start_a_submission
+    prizeHint: 5000
+    submitUrl: https://hackthefashion-global-26.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-10T21:36:23.706Z
+  lastWatch: 2026-12-11T22:39:07.746Z
   source: devpost-auto+manual
-  added: 44
-  updated: 8
-  scanned: 58
+  added: 43
+  updated: 7
+  scanned: 54
   kept: 40
