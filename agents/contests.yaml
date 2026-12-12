@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-11T22:39:07.746Z
+# lastWatch: 2026-12-12T21:14:11.994Z
 contests:
   - at: 2026-12-02T00:41:35.998Z
     type: devpost-auto
@@ -175,9 +175,9 @@ contests:
     url: https://ugreenhackathon.devpost.com/
     ongoing: true
     period:
-      en: Oct 22 - Dec 16, 2026
-      ja: Oct 22 - Dec 16, 2026
-      zh: Oct 22 - Dec 16, 2026
+      en: Oct 22 - Dec 13, 2026
+      ja: Oct 22 - Dec 13, 2026
+      zh: Oct 22 - Dec 13, 2026
     sourceNote: Devpost auto · prize~46000 · score 110 · UGREEN
     auto: true
     joinScore: 110
@@ -547,22 +547,22 @@ contests:
     joinScore: 103
     prizeHint: 6000
     submitUrl: https://youcam-api-skin-ai-ecommerce.devpost.com/challenges/start_a_submission
-  - at: 2026-12-11T22:39:07.724Z
+  - at: 2026-12-12T21:14:11.968Z
     type: devpost-auto
-    title: HackTheFashion Global'26
-    url: https://hackthefashion-global-26.devpost.com/
+    title: CSAI RESEARCH | WINTER 26
+    url: https://csai-research-winter-26.devpost.com/
     ongoing: true
     period:
       en: Dec 08 - 31, 2026
       ja: Dec 08 - 31, 2026
       zh: Dec 08 - 31, 2026
-    sourceNote: Devpost auto · prize~5000 · score 98 · AI SKILLS LAB KIET
+    sourceNote: Devpost auto · prize~1000 · score 98 · Cal Poly San Luis Obispo
     auto: true
     joinScore: 98
-    prizeHint: 5000
-    submitUrl: https://hackthefashion-global-26.devpost.com/challenges/start_a_submission
+    prizeHint: 1000
+    submitUrl: https://csai-research-winter-26.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-11T22:39:07.746Z
+  lastWatch: 2026-12-12T21:14:11.994Z
   source: devpost-auto+manual
   added: 43
   updated: 7
