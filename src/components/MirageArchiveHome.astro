@@ -10,6 +10,7 @@ interface Props {
 }
 
 const { thoughts, lang = 'en' } = Astro.props;
+const studioHome = lang === 'ja' ? 'https://eliora-studio.com/' : `https://eliora-studio.com/${lang}/`;
 const exItems = getExCards(lang);
 const geekHub = `/${lang}/geekspell/`;
 const geekChips = {
@@ -35,7 +36,7 @@ const copy = {
     eyebrow: 'EX_Her · Perception Archive / Art × Words × Nervous System',
     heroTitle: 'Miragea reads the signal before the world names it.',
     heroLead: 'An archive of HSP perception, cosmic fantasy, music-film works, and the EX system — eight routes from public X fragments into AI, canvas, and civilization-scale imagination.',
-    heroNote: 'Miragea preserves the creator: perception, mystery, affection, fragments, and experiments. Eliora turns that energy into working systems. Cosmic Atelier runs the next job through AI.',
+    heroNote: 'Miragea is where the artist gathers impressions, fragments and experiments. At Eliora Studio, that same imagination gives shape to your dreams in portraits and films.',
     profileBio: 'Art, visuals, words, HSP perception, nervous-system domino dissection — and the systems that turn sensation into production.',
     identityTitle: 'Identity',
     identityCopy: 'This archive is not only a profile. It is a living index of how Miragea sees, feels, questions, learns, and converts sensation into systems.',
@@ -50,7 +51,7 @@ const copy = {
     worksTitle: 'Large X Works',
     worksCopy: 'These video and music works are too large for GitHub Pages. The archive links to the X originals instead of storing the files.',
     routesTitle: 'Routes',
-    routesCopy: 'Miragea preserves the origin. Eliora ships workflows and consulting. Cosmic Atelier runs production operations.',
+    routesCopy: 'Creation begins at Miragea. Eliora Studio brings your dreams to life, with Cosmic Atelier supporting production behind the scenes.',
     recordsTitle: 'Perception Records',
     recordsCopy: 'Existing thoughts remain as the archive body: silence, sensory processing, emotion, music, color, memory, and system.',
     layer3Copy: 'Tri-regional Cosmic Atelier — filmmaker (EN), workflow architect (JA), creator economy (ZH). Not translations.',
@@ -68,13 +69,15 @@ const copy = {
     badgeWords: 'Words',
     badgeHsp: 'HSP',
     followX: 'Follow on X',
+    dreams: 'Dream Experiences',
+    techArchive: 'Technology Archive',
     ipfsMirror: 'IPFS Mirror',
     githubLayer: 'Miragea Archive',
-    githubCopy: "Portfolio, essays, perception records, and public routes — the origin layer behind Eliora's production systems.",
+    githubCopy: 'Portfolios, essays and notes on perception trace the origins of the work at Eliora Studio.',
     openArchive: 'Open Mirage Archive',
     ipfsCopy: 'A durable mirror that keeps the archive reachable outside ordinary hosting.',
     openIpfs: 'Open IPFS Mirror',
-    elioraCopy: 'AI workflow studio — ComfyUI automation, visual planning, digital products, and enterprise consulting.',
+    elioraCopy: 'A couture portrait, a journey you have always imagined, a family memory told on film. Each piece begins with your story.',
     openEx: 'Open route',
     openWork: 'Open on X',
     liveTitle: 'Enter the living systems',
@@ -99,7 +102,7 @@ const copy = {
     eyebrow: 'EX_Her · 知覚アーカイブ / 芸術 × 言葉 × 神経系',
     heroTitle: 'Mirageaは、世界が名づける前に信号を読む。',
     heroLead: 'HSPの知覚、宇宙幻想、音楽映像、EXシステム——公開X断片から八つのルートへ伸び、AI・キャンバス・文明の想像へつながる永続アーカイブ。',
-    heroNote: 'Mirageaは創作者の知覚・神秘・断片を保存する。Elioraはそれを実用インフラへ。宇宙AIアトリエは、次の仕事をAIに回す実行層。',
+    heroNote: 'Mirageaは、創作者の感性や思索、実験の記録が息づく場所。その想像力を受け継ぐEliora Studioが、あなたの夢を一枚の絵や短い映画に仕立てます。',
     profileBio: '知覚アーカイブの作者。HSPの神経系を読み、AI×宇宙×幻想を、EXの八ルートと作品へ変換する。',
     identityTitle: 'アイデンティティ',
     identityCopy: 'このアーカイブは単なるプロフィールではありません。Mirageaがどのように見て、感じ、問い、学び、感覚をシステムへ変えるかの索引です。',
@@ -114,7 +117,7 @@ const copy = {
     worksTitle: '大型X作品',
     worksCopy: '大きすぎてGitHub Pagesへ置けない動画・音楽作品は、ファイルを保存せずXの元投稿へ連携します。',
     routesTitle: 'ルート',
-    routesCopy: 'Mirageaが起点を保存し、Elioraがワークフローと相談を届け、アトリエが制作運用を回します。',
+    routesCopy: '創造の原点はMiragea。Eliora Studioが一人ひとりの夢を作品にし、宇宙AIアトリエがその制作を支えます。',
     recordsTitle: '知覚記録',
     recordsCopy: '既存の記事は、沈黙、感覚処理、感情、音楽、色、記憶、システムを残すアーカイブの本文です。',
     layer3Copy: '三言語別編集の宇宙AIアトリエ——映像作家（EN）、ワークフローアーキテクト（JA）、クリエイター経済（ZH）。翻訳ではありません。',
@@ -132,13 +135,15 @@ const copy = {
     badgeWords: '言葉',
     badgeHsp: 'HSP',
     followX: 'Xを見る',
+    dreams: '夢を形にする',
+    techArchive: '技術アーカイブ',
     ipfsMirror: 'IPFSミラー',
     githubLayer: 'Mirageaアーカイブ',
-    githubCopy: 'ポートフォリオ、エッセイ、知覚記録、公開ルート — Elioraの制作システムの起点です。',
+    githubCopy: '作品、エッセイ、知覚の記録から、Eliora Studioの創作の原点をたどります。',
     openArchive: 'Mirage Archiveを開く',
     ipfsCopy: '通常のホスティングとは別に、アーカイブを残すための耐久ミラーです。',
     openIpfs: 'IPFSミラーを開く',
-    elioraCopy: 'AIワークフロースタジオ — ComfyUI自動化、視覚プランニング、デジタル商品、企業向けコンサルティング。',
+    elioraCopy: 'ドレスをまとう肖像、憧れの旅、家族の記憶をつなぐ映像。あなたの物語から、世界にひとつの作品をつくります。',
     openEx: 'ルートを開く',
     openWork: 'Xで開く',
     liveTitle: '生きているシステムへ',
@@ -163,7 +168,7 @@ const copy = {
     eyebrow: 'EX_Her · 感知档案 / 艺术 × 文字 × 神经系统',
     heroTitle: 'Miragea 在命名之前，先听见信号。',
     heroLead: '高敏感知觉、宇宙幻想、音乐影像与 EX 系统——从公开 X 片段长出八条路线，通向 AI、画布与未来文明想象。',
-    heroNote: 'Miragea 保存创作者本身：感知、神秘、爱意、碎片与实验。Eliora 将其变为可用系统。宇宙 AI 工坊让 AI 推进下一项工作。',
+    heroNote: 'Miragea 记录创作者的感悟、思考与实验。Eliora Studio 延续这份想象力，将你的梦想化为一幅肖像或一部短片。',
     profileBio: '感知档案作者。读取高敏感神经系统，把 AI×宇宙×幻想 写进 EX 八路线与影像作品。',
     identityTitle: '身份',
     identityCopy: '这个档案不只是个人简介，而是 Miragea 如何观看、感受、提问、学习，并把感受转成系统的索引。',
@@ -178,7 +183,7 @@ const copy = {
     worksTitle: '大型 X 作品',
     worksCopy: '过大的视频和音乐作品不存入 GitHub Pages，而是链接到 X 原帖。',
     routesTitle: '路线',
-    routesCopy: 'Miragea 保存源头，Eliora 交付工作流与咨询，工坊负责制作运营。',
+    routesCopy: '创作始于 Miragea。Eliora Studio 将每个人的梦想化为作品，宇宙 AI 工坊为创作提供幕后支持。',
     recordsTitle: '感知记录',
     recordsCopy: '现有文章保留为档案主体：沉默、感官处理、情绪、音乐、色彩、记忆与系统。',
     layer3Copy: '三语独立编辑的宇宙 AI 工坊——影像作家（EN）、工作流架构师（JA）、创作者经济（ZH）。不是互译。',
@@ -196,13 +201,15 @@ const copy = {
     badgeWords: '文字',
     badgeHsp: 'HSP',
     followX: '查看 X',
+    dreams: '梦想体验',
+    techArchive: '技术档案',
     ipfsMirror: 'IPFS 镜像',
     githubLayer: 'Miragea 档案',
-    githubCopy: '作品集、文章、感知记录与公开路线 — Eliora 制作系统的源头层。',
+    githubCopy: '从作品、随笔与感知记录中，探寻 Eliora Studio 的创作源头。',
     openArchive: '打开 Mirage Archive',
     ipfsCopy: '在普通托管之外，让档案持续可访问的耐久镜像。',
     openIpfs: '打开 IPFS 镜像',
-    elioraCopy: 'AI 工作流工作室 — ComfyUI 自动化、视觉规划、数字商品与企业咨询。',
+    elioraCopy: '一幅身着华服的肖像、一场向往已久的旅行、一部珍藏家庭回忆的短片。每件作品都从你的故事开始。',
     openEx: '打开路线',
     openWork: '在 X 打开',
     liveTitle: '进入会呼吸的系统',
@@ -243,9 +250,15 @@ const copy = {
           <a class="relative inline-flex min-h-12 items-center justify-center overflow-hidden rounded-lg border border-rose-400/40 bg-black px-5 font-bold text-rose-50 shadow-rose-900/50 transition hover:border-rose-300/70" href={`/eliora/media-vault/?lang=${lang}`}><span class="pointer-events-none absolute -right-3 -top-3 h-10 w-10 rounded-full" style="background:radial-gradient(circle, rgba(244,63,94,.62) 0%, rgba(244,63,94,.22) 36%, transparent 70%)"></span><span class="pointer-events-none absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-black"></span><span class="relative">{copy.heroVault}</span></a>
           <a class="relative inline-flex min-h-12 items-center justify-center overflow-hidden rounded-lg border border-cyan-400/35 bg-black px-5 font-bold text-cyan-50 shadow-cyan-900/40 transition hover:border-cyan-300/70" href={`/eliora/atelier/${lang}/contact/`}><span class="pointer-events-none absolute -right-3 -top-3 h-10 w-10 rounded-full" style="background:radial-gradient(circle, rgba(34,211,238,.55) 0%, rgba(34,211,238,.18) 38%, transparent 72%)"></span><span class="pointer-events-none absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-black"></span><span class="relative">{copy.enterpriseContact}</span></a>
           <a class="relative inline-flex min-h-12 items-center justify-center overflow-hidden rounded-lg border border-[#2e4a9e]/70 bg-black px-5 font-bold text-[#e8ecf4] shadow-[0_0_24px_rgba(26,26,62,.65)] transition hover:border-[#c8d0e0]/60" href={`/eliora/discovery/${lang}/`}><span class="pointer-events-none absolute -right-3 -top-3 h-10 w-10 rounded-full" style="background:radial-gradient(circle, rgba(46,74,158,.75) 0%, rgba(26,26,62,.35) 40%, transparent 72%)"></span><span class="pointer-events-none absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-black"></span><span class="relative">{copy.heroDiscovery}</span></a>
-          <a class="relative inline-flex min-h-12 items-center justify-center overflow-hidden rounded-lg border border-[#c9a962]/55 bg-black px-5 font-bold text-[#f3e6c4] shadow-[0_0_24px_rgba(201,169,98,.28)] transition hover:border-[#c9a962]/80" href="/eliora/index.html"><span class="pointer-events-none absolute -right-3 -top-3 h-10 w-10 rounded-full" style="background:radial-gradient(circle, rgba(201,169,98,.62) 0%, rgba(201,169,98,.2) 38%, transparent 72%)"></span><span class="pointer-events-none absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-black"></span><span class="relative">{copy.enterEliora}</span></a>
+          <a class="relative inline-flex min-h-12 items-center justify-center overflow-hidden rounded-lg border border-[#c9a962]/55 bg-black px-5 font-bold text-[#f3e6c4] shadow-[0_0_24px_rgba(201,169,98,.28)] transition hover:border-[#c9a962]/80" href={studioHome}><span class="pointer-events-none absolute -right-3 -top-3 h-10 w-10 rounded-full" style="background:radial-gradient(circle, rgba(201,169,98,.62) 0%, rgba(201,169,98,.2) 38%, transparent 72%)"></span><span class="pointer-events-none absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-black"></span><span class="relative">{copy.enterEliora}</span></a>
           <a class="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/15 px-5 font-bold text-stone-100 transition hover:border-white/35" href={`/eliora/atelier/${lang}/`}>{copy.enterAtelier}</a>
           <a class="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/15 px-5 font-bold text-stone-100 transition hover:border-white/35" href="https://x.com/Miragea_S/">{copy.followX}</a>
+          <a href={studioHome + 'experiences/'} class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-[#d6ba8b]/70 bg-[#d6ba8b]/10 px-5 font-bold text-[#f4dfba] transition-colors hover:border-[#f4dfba] hover:bg-[#d6ba8b]/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f4dfba]">
+            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#dfbd87" stroke-width="1.6" stroke-linejoin="round">
+              <path d="M10 3Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 3ZM19 1Q19 5 23 5Q19 5 19 9Q19 5 15 5Q19 5 19 1Z"/>
+            </svg>
+            {copy.dreams}<span aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
 
@@ -386,7 +399,8 @@ const copy = {
           <span class="mb-4 block text-xs uppercase tracking-[0.16em] text-yellow-300">{copy.routeStudio}</span>
           <h3 class="mb-3 text-2xl">Eliora</h3>
           <p class="mb-5 leading-8 text-stone-400">{copy.elioraCopy}</p>
-          <a class="font-bold" href="/eliora/index.html">{copy.enterEliora}</a>
+          <a class="font-bold" href={studioHome}>{copy.enterEliora} ↗</a>
+          <a class="mt-3 block text-sm text-stone-400 hover:text-stone-100" href="/eliora/index.html">{copy.techArchive}</a>
         </article>
         <article class="rounded-lg border border-amber-200/20 bg-black/55 p-6 md:col-span-3">
           <span class="mb-4 block text-xs uppercase tracking-[0.16em] text-amber-200">{copy.routeAtelier}</span>
