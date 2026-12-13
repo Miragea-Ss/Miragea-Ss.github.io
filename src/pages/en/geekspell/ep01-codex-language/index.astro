@@ -8,7 +8,6 @@ const YT_ID = '';
 const YT_WATCH = YT_ID ? `https://youtu.be/${YT_ID}` : '';
 const YT_EMBED = YT_ID ? `https://www.youtube.com/embed/${YT_ID}` : '';
 const BILI = 'https://www.bilibili.com/video/BV1psMj6zEv7/';
-const LOCAL_HINT = 'H:/Grok/geekspell-ep01-youtube-2026-07-11/youtube-ready/GeekSpell-EP01-Codex-Language-EN-YouTube.mp4';
 ---
 
 <Layout title="EP01 · Codex Prompt Language | GeekSpell" lang="en">
@@ -37,8 +36,7 @@ const LOCAL_HINT = 'H:/Grok/geekspell-ep01-youtube-2026-07-11/youtube-ready/Geek
           </div>
         ) : (
           <div class="gs-player-fallback">
-            <p>YouTube file ready locally — set <code>YT_ID</code> after upload.</p>
-            <p class="gs-note mono">{LOCAL_HINT}</p>
+            <p>Read the English guide below or watch the episode in Chinese.</p>
             <a class="gs-btn" href={BILI} target="_blank" rel="noopener">Chinese version on Bilibili →</a>
           </div>
         )

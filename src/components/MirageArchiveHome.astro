@@ -242,7 +242,7 @@ const copy = {
           <span class="h-2 w-2 rounded-lg bg-rose-400 shadow-[0_0_18px_rgba(251,113,133,.85)]"></span>
           {copy.eyebrow}
         </div>
-        <h1 class="max-w-4xl text-5xl font-extralight leading-[0.94] tracking-normal md:text-8xl">{copy.heroTitle}</h1>
+        <h1 class="max-w-4xl text-5xl font-extralight leading-[0.94] tracking-normal md:text-8xl">{lang === 'en' ? copy.heroTitle : copy.heroTitle.split(/(?<=、|，|前に)/u).map(phrase => <span>{phrase}</span>)}</h1>
         <p class="mt-7 max-w-3xl text-lg leading-8 text-stone-400 md:text-xl">{copy.heroLead}</p>
         <p class="mt-5 max-w-3xl leading-8 text-stone-300">{copy.heroNote}</p>
         <div class="mt-9 flex flex-wrap gap-3">
@@ -253,11 +253,12 @@ const copy = {
           <a class="relative inline-flex min-h-12 items-center justify-center overflow-hidden rounded-lg border border-[#c9a962]/55 bg-black px-5 font-bold text-[#f3e6c4] shadow-[0_0_24px_rgba(201,169,98,.28)] transition hover:border-[#c9a962]/80" href={studioHome}><span class="pointer-events-none absolute -right-3 -top-3 h-10 w-10 rounded-full" style="background:radial-gradient(circle, rgba(201,169,98,.62) 0%, rgba(201,169,98,.2) 38%, transparent 72%)"></span><span class="pointer-events-none absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-black"></span><span class="relative">{copy.enterEliora}</span></a>
           <a class="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/15 px-5 font-bold text-stone-100 transition hover:border-white/35" href={`/eliora/atelier/${lang}/`}>{copy.enterAtelier}</a>
           <a class="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/15 px-5 font-bold text-stone-100 transition hover:border-white/35" href="https://x.com/Miragea_S/">{copy.followX}</a>
-          <a href={studioHome + 'experiences/'} class="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-[#d6ba8b]/70 bg-[#d6ba8b]/10 px-5 font-bold text-[#f4dfba] transition-colors hover:border-[#f4dfba] hover:bg-[#d6ba8b]/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#f4dfba]">
+          <a href={studioHome + 'experiences/'} class="dream-link relative inline-flex min-h-12 items-center justify-center gap-2 overflow-hidden rounded-lg border px-5 font-bold">
+            <span class="eclipse" aria-hidden="true"></span>
             <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#dfbd87" stroke-width="1.6" stroke-linejoin="round">
               <path d="M10 3Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 3ZM19 1Q19 5 23 5Q19 5 19 9Q19 5 15 5Q19 5 19 1Z"/>
             </svg>
-            {copy.dreams}<span aria-hidden="true">↗</span>
+            <span>{copy.dreams}</span><span aria-hidden="true">↗</span>
           </a>
         </div>
       </div>
@@ -475,3 +476,76 @@ const copy = {
     <div class="mx-auto max-w-7xl text-xs text-stone-500">© Miragea · Eliora</div>
   </footer>
 </main>
+
+<style>
+  h1 { text-wrap: balance; }
+  h1:lang(ja), h1:lang(zh) {
+    line-height: 1.13;
+    font-size: min(9.4vw, clamp(2.4rem, 5.6vw, 5.15rem));
+  }
+  h1 > span { display: inline-block; }
+  @media (max-width: 480px) {
+    h1:lang(zh) { font-size: 8.4vw; }
+  }
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    h1:lang(ja), h1:lang(zh) { font-size: 5vw; }
+  }
+  .dream-link {
+    isolation: isolate;
+    color: #f9eaca;
+    border-color: transparent;
+    background:
+      radial-gradient(ellipse 62% 145% at 4% 116%, #133744ab, transparent 72%) padding-box,
+      radial-gradient(ellipse 52% 170% at 96% -24%, #91623680, transparent 74%) padding-box,
+      linear-gradient(115deg, #070b10, #100d14 60%, #100d10) padding-box,
+      linear-gradient(115deg, #37545c, #816647 48%, #e6c794 94%, #916d4b) border-box;
+    box-shadow: inset 0 1px 0 #fff4d20c, 0 7px 20px -6px #af7c393b;
+    transition: transform .7s ease, box-shadow .7s ease, color .5s;
+  }
+  .dream-link::before {
+    content: '';
+    position: absolute;
+    inset: auto 0 -44% -15%;
+    height: 60%;
+    border-top: 1px solid #a1d8e71f;
+    border-radius: 50%;
+    transform: rotate(-5deg);
+    z-index: -1;
+  }
+  .eclipse {
+    position: absolute;
+    top: 6px;
+    right: 7px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #050407;
+    box-shadow: 0 0 10px 6px #f3c67777;
+    pointer-events: none;
+  }
+  /* Reuse the logo's breath on the halo only. Keep the core and label still. */
+  .eclipse::before {
+    content: '';
+    position: absolute;
+    inset: -18px;
+    z-index: -1;
+    border-radius: inherit;
+    --brand-glow-blur: 1.3px;
+    --brand-glow-opacity: .92;
+    background: radial-gradient(circle, var(--brand-moon-cream), #eeb56475 34%, transparent 71%);
+    animation: brandMoonBreathMiragea 6.6s ease-in-out infinite;
+  }
+  .dream-link:hover, .dream-link:focus-visible {
+    color: #fff8ed;
+    box-shadow: inset 0 0 12px #f3cc8417, 0 6px 24px -4px #d6b37252;
+  }
+  .dream-link:focus-visible { outline: 2px solid #ffe3a6; outline-offset: 4px; }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .dream-link:hover { transform: scale(1.02); }
+  }
+  .dream-link:active { box-shadow: inset 0 2px 8px #0009; }
+  @media (prefers-reduced-motion: reduce) {
+    .dream-link { transition: none; }
+    .eclipse::before { animation: none; }
+  }
+</style>
