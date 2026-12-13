@@ -253,13 +253,16 @@ const copy = {
           <a class="relative inline-flex min-h-12 items-center justify-center overflow-hidden rounded-lg border border-[#c9a962]/55 bg-black px-5 font-bold text-[#f3e6c4] shadow-[0_0_24px_rgba(201,169,98,.28)] transition hover:border-[#c9a962]/80" href={studioHome}><span class="pointer-events-none absolute -right-3 -top-3 h-10 w-10 rounded-full" style="background:radial-gradient(circle, rgba(201,169,98,.62) 0%, rgba(201,169,98,.2) 38%, transparent 72%)"></span><span class="pointer-events-none absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-black"></span><span class="relative">{copy.enterEliora}</span></a>
           <a class="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/15 px-5 font-bold text-stone-100 transition hover:border-white/35" href={`/eliora/atelier/${lang}/`}>{copy.enterAtelier}</a>
           <a class="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/15 px-5 font-bold text-stone-100 transition hover:border-white/35" href="https://x.com/Miragea_S/">{copy.followX}</a>
-          <a href={studioHome + 'experiences/'} class="dream-link relative inline-flex min-h-12 items-center justify-center gap-2 overflow-hidden rounded-lg border px-5 font-bold">
-            <span class="eclipse" aria-hidden="true"></span>
-            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#dfbd87" stroke-width="1.6" stroke-linejoin="round">
-              <path d="M10 3Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 3ZM19 1Q19 5 23 5Q19 5 19 9Q19 5 15 5Q19 5 19 1Z"/>
-            </svg>
-            <span>{copy.dreams}</span><span aria-hidden="true">↗</span>
-          </a>
+          <div class="dream-entry relative inline-flex">
+            <a href={studioHome + 'experiences/'} aria-describedby="dream-destination" class="dream-link relative inline-flex min-h-12 items-center justify-center gap-2 overflow-hidden rounded-lg border px-5 font-bold">
+              <span class="eclipse" aria-hidden="true"></span>
+              <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#dfbd87" stroke-width="1.6" stroke-linejoin="round">
+                <path d="M10 3Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 3ZM19 1Q19 5 23 5Q19 5 19 9Q19 5 15 5Q19 5 19 1Z"/>
+              </svg>
+              <span>{copy.dreams}</span><span class="passage" aria-hidden="true">↗</span>
+            </a>
+            <span id="dream-destination" lang="en">Eliora Studio</span>
+          </div>
         </div>
       </div>
 
@@ -490,6 +493,18 @@ const copy = {
   @media (min-width: 1024px) and (max-width: 1279px) {
     h1:lang(ja), h1:lang(zh) { font-size: 5vw; }
   }
+  #dream-destination {
+    position: absolute;
+    inset: 100% 0 auto;
+    padding-top: .55rem;
+    text-align: center;
+    color: #e6cfa9;
+    font-size: .75rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    opacity: 0;
+  }
+  .dream-entry:is(:focus-within, :hover) #dream-destination { opacity: 1; }
   .dream-link {
     isolation: isolate;
     color: #f9eaca;
@@ -523,21 +538,40 @@ const copy = {
     box-shadow: 0 0 10px 6px #f3c67777;
     pointer-events: none;
   }
-  /* Reuse the logo's breath on the halo only. Keep the core and label still. */
+  /* Deep Breath's asymmetric timing, with the halo scaled down to a 7px disc. */
   .eclipse::before {
     content: '';
     position: absolute;
     inset: -18px;
     z-index: -1;
     border-radius: inherit;
-    --brand-glow-blur: 1.3px;
-    --brand-glow-opacity: .92;
-    background: radial-gradient(circle, var(--brand-moon-cream), #eeb56475 34%, transparent 71%);
-    animation: brandMoonBreathMiragea 6.6s ease-in-out infinite;
+    background: radial-gradient(circle, transparent 10%, var(--brand-moon-cream) 29%, #f0b56b6b 43%, transparent 71%);
+    animation: dreamMoonBreath 8.6s ease-in-out infinite;
+  }
+  @keyframes dreamMoonBreath {
+    0%, 100% { transform: scale(.93); opacity: .52; filter: blur(1.5px); }
+    18% { transform: scale(.97); opacity: .64; filter: blur(1.8px); }
+    50% { transform: scale(1.07); opacity: .98; filter: blur(2.8px); }
+    78% { transform: scale(.99); opacity: .70; filter: blur(2.1px); }
   }
   .dream-link:hover, .dream-link:focus-visible {
     color: #fff8ed;
     box-shadow: inset 0 0 12px #f3cc8417, 0 6px 24px -4px #d6b37252;
+  }
+  /* Let the archive's rose light meet the warm edge only on approach. */
+  .dream-entry:is(:hover, :focus-within) .dream-link::before {
+    border-color: #f1c99066;
+    box-shadow: 0 -6px 18px #ec739932;
+  }
+  .dream-entry:is(:hover, :focus-within) .eclipse {
+    box-shadow: 0 0 12px 7px #ffe1a880;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .dream-link::before, .eclipse, .passage, #dream-destination {
+      transition: opacity .5s, box-shadow .7s, border-color .7s, transform .7s;
+    }
+    .dream-entry:is(:hover, :focus-within) .dream-link::before { transform: translateY(-4px) rotate(-3deg); }
+    .dream-entry:is(:hover, :focus-within) .passage { transform: translate(2px, -2px); }
   }
   .dream-link:focus-visible { outline: 2px solid #ffe3a6; outline-offset: 4px; }
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
