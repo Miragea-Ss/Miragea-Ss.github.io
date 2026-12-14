@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-13T20:35:54.649Z
+# lastWatch: 2026-12-14T23:52:37.077Z
 contests:
   - at: 2026-12-02T00:41:35.998Z
     type: devpost-auto
@@ -29,6 +29,20 @@ contests:
     joinScore: 115
     prizeHint: 25000
     submitUrl: https://cloud9.devpost.com/challenges/start_a_submission
+  - at: 2026-11-18T14:46:49.561Z
+    type: devpost-auto
+    title: Build with AI - PICO Space Program
+    url: https://pico-space-program.devpost.com/
+    ongoing: true
+    period:
+      en: Nov 18, 2026 - Feb 01, 2027
+      ja: Nov 18, 2026 - Feb 01, 2027
+      zh: Nov 18, 2026 - Feb 01, 2027
+    sourceNote: Devpost auto · prize~51000 · score 115 · XR Bootcamp
+    auto: true
+    joinScore: 115
+    prizeHint: 51000
+    submitUrl: https://pico-space-program.devpost.com/challenges/start_a_submission
   - at: 2026-08-11T06:46:50.154Z
     type: devpost-auto
     title: Agents for Humans Hackathon
@@ -71,20 +85,6 @@ contests:
     joinScore: 110
     prizeHint: 15000
     submitUrl: https://zyrelyx-global-ai-hackathon.devpost.com/challenges/start_a_submission
-  - at: 2026-11-18T14:46:49.561Z
-    type: devpost-auto
-    title: Build with AI - PICO Space Program
-    url: https://pico-space-program.devpost.com/
-    ongoing: true
-    period:
-      en: Nov 18, 2026 - Feb 01, 2027
-      ja: Nov 18, 2026 - Feb 01, 2027
-      zh: Nov 18, 2026 - Feb 01, 2027
-    sourceNote: Devpost auto · prize~51000 · score 110 · XR Bootcamp
-    auto: true
-    joinScore: 110
-    prizeHint: 51000
-    submitUrl: https://pico-space-program.devpost.com/challenges/start_a_submission
   - at: 2026-11-12T14:14:09.188Z
     type: devpost-auto
     title: "#BuildHybridAI 2026"
@@ -547,24 +547,24 @@ contests:
     joinScore: 103
     prizeHint: 6000
     submitUrl: https://youcam-api-skin-ai-ecommerce.devpost.com/challenges/start_a_submission
-  - at: 2026-12-13T20:35:54.630Z
+  - at: 2026-12-14T23:52:37.042Z
     type: devpost-auto
-    title: HackTheFashion Global'26
-    url: https://hackthefashion-global-26.devpost.com/
+    title: CSAI RESEARCH | WINTER 26
+    url: https://csai-research-winter-26.devpost.com/
     ongoing: true
     period:
       en: Dec 08 - 31, 2026
       ja: Dec 08 - 31, 2026
       zh: Dec 08 - 31, 2026
-    sourceNote: Devpost auto · prize~5000 · score 98 · AI SKILLS LAB KIET
+    sourceNote: Devpost auto · prize~1000 · score 98 · Cal Poly San Luis Obispo
     auto: true
     joinScore: 98
-    prizeHint: 5000
-    submitUrl: https://hackthefashion-global-26.devpost.com/challenges/start_a_submission
+    prizeHint: 1000
+    submitUrl: https://csai-research-winter-26.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-13T20:35:54.649Z
+  lastWatch: 2026-12-14T23:52:37.077Z
   source: devpost-auto+manual
-  added: 41
+  added: 39
   updated: 6
-  scanned: 51
+  scanned: 48
   kept: 40
