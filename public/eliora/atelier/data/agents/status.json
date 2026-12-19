@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T11:45:27.364Z",
+  "generatedAt": "2026-12-19T11:13:11.651Z",
   "agents": {
     "campaign-watcher": {
       "status": "active",
-      "lastRun": "2026-12-18T11:45:27.297Z",
+      "lastRun": "2026-12-19T11:13:11.592Z",
       "summary": {
         "en": "40 open · 40 join-worthy · auto-watch",
         "ja": "募集中40件 · 参加推奨40件 · 自動監視",
@@ -76,6 +76,18 @@
           }
         },
         {
+          "at": "2026-12-19T11:13:11.571Z",
+          "type": "devpost-auto",
+          "title": "★ JOIN? (110) Nebius AI Builder Hackathon",
+          "url": "https://nebiusaibuilderhackathon.devpost.com/",
+          "ongoing": true,
+          "period": {
+            "en": "Dec 18, 2026 - Mar 11, 2027",
+            "ja": "Dec 18, 2026 - Mar 11, 2027",
+            "zh": "Dec 18, 2026 - Mar 11, 2027"
+          }
+        },
+        {
           "at": "2026-12-02T00:41:35.998Z",
           "type": "devpost-auto",
           "title": "★ JOIN? (110) Zyrelyx Global AI Hackathon",
@@ -121,18 +133,6 @@
             "en": "Nov 06 - 10, 2026",
             "ja": "Nov 06 - 10, 2026",
             "zh": "Nov 06 - 10, 2026"
-          }
-        },
-        {
-          "at": "2026-11-02T21:22:11.062Z",
-          "type": "devpost-auto",
-          "title": "★ JOIN? (110) QNX Global Hackathon",
-          "url": "https://qnx.devpost.com/",
-          "ongoing": true,
-          "period": {
-            "en": "Nov 02 - Dec 15, 2026",
-            "ja": "Nov 02 - Dec 15, 2026",
-            "zh": "Nov 02 - Dec 15, 2026"
           }
         }
       ]

@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-18T11:45:27.297Z
+# lastWatch: 2026-12-19T11:13:11.592Z
 contests:
   - at: 2026-12-02T00:41:35.998Z
     type: devpost-auto
@@ -71,6 +71,20 @@ contests:
     joinScore: 115
     prizeHint: 20500
     submitUrl: https://datahub.devpost.com/challenges/start_a_submission
+  - at: 2026-12-19T11:13:11.571Z
+    type: devpost-auto
+    title: Nebius AI Builder Hackathon
+    url: https://nebiusaibuilderhackathon.devpost.com/
+    ongoing: true
+    period:
+      en: Dec 18, 2026 - Mar 11, 2027
+      ja: Dec 18, 2026 - Mar 11, 2027
+      zh: Dec 18, 2026 - Mar 11, 2027
+    sourceNote: Devpost auto · prize~50000 · score 110 · nebius
+    auto: true
+    joinScore: 110
+    prizeHint: 50000
+    submitUrl: https://nebiusaibuilderhackathon.devpost.com/challenges/start_a_submission
   - at: 2026-12-02T00:41:35.998Z
     type: devpost-auto
     title: Zyrelyx Global AI Hackathon
@@ -547,24 +561,10 @@ contests:
     joinScore: 103
     prizeHint: 6000
     submitUrl: https://youcam-api-skin-ai-ecommerce.devpost.com/challenges/start_a_submission
-  - at: 2026-12-18T11:45:27.273Z
-    type: devpost-auto
-    title: HackTheFashion Global'26
-    url: https://hackthefashion-global-26.devpost.com/
-    ongoing: true
-    period:
-      en: Dec 08 - 31, 2026
-      ja: Dec 08 - 31, 2026
-      zh: Dec 08 - 31, 2026
-    sourceNote: Devpost auto · prize~5000 · score 98 · AI SKILLS LAB KIET
-    auto: true
-    joinScore: 98
-    prizeHint: 5000
-    submitUrl: https://hackthefashion-global-26.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-18T11:45:27.297Z
+  lastWatch: 2026-12-19T11:13:11.592Z
   source: devpost-auto+manual
-  added: 39
+  added: 38
   updated: 5
   scanned: 47
   kept: 40
