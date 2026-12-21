@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T11:22:21.407Z",
+  "generatedAt": "2026-12-21T13:47:55.194Z",
   "agents": {
     "campaign-watcher": {
       "status": "active",
-      "lastRun": "2026-12-20T11:22:21.340Z",
+      "lastRun": "2026-12-21T13:47:55.123Z",
       "summary": {
         "en": "40 open · 40 join-worthy · auto-watch",
         "ja": "募集中40件 · 参加推奨40件 · 自動監視",
@@ -76,6 +76,18 @@
           }
         },
         {
+          "at": "2026-12-21T13:47:55.099Z",
+          "type": "devpost-auto",
+          "title": "★ JOIN? (110) ForgeHacks December 2026",
+          "url": "https://forgehacks-december-2026.devpost.com/",
+          "ongoing": true,
+          "period": {
+            "en": "Dec 20 - 27, 2026",
+            "ja": "Dec 20 - 27, 2026",
+            "zh": "Dec 20 - 27, 2026"
+          }
+        },
+        {
           "at": "2026-12-19T11:13:11.571Z",
           "type": "devpost-auto",
           "title": "★ JOIN? (110) Nebius AI Builder Hackathon",
@@ -121,18 +133,6 @@
             "en": "Nov 06 - 25, 2026",
             "ja": "Nov 06 - 25, 2026",
             "zh": "Nov 06 - 25, 2026"
-          }
-        },
-        {
-          "at": "2026-11-06T13:25:59.476Z",
-          "type": "devpost-auto",
-          "title": "★ JOIN? (110) Ctrl+V Hackathon",
-          "url": "https://ctrl-v-hackathon-31831.devpost.com/",
-          "ongoing": true,
-          "period": {
-            "en": "Nov 06 - 10, 2026",
-            "ja": "Nov 06 - 10, 2026",
-            "zh": "Nov 06 - 10, 2026"
           }
         }
       ]
