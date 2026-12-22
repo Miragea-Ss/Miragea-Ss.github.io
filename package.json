@@ -6,6 +6,7 @@
     "dev": "astro dev",
     "prebuild": "node scripts/generate-media-vault-locales.mjs",
     "build": "npm run agents:validate && astro build",
+    "postbuild": "node scripts/check-publication.mjs",
     "media-vault:locales": "node scripts/generate-media-vault-locales.mjs",
     "agents:add": "node scripts/agent-add.mjs",
     "workflows:adapt": "node scripts/adapt-workflow-hivram.mjs",

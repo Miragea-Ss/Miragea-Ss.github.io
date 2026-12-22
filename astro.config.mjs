@@ -8,6 +8,8 @@ export default defineConfig({
   site: 'https://miragea-ss.github.io',
   trailingSlash: 'always',
   vite: {
+    // Keep production source maps out of the Pages artifact.
+    build: { sourcemap: false },
     plugins: [tailwindcss()]
   }
 });
