@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-23T12:52:14.649Z
+# lastWatch: 2026-12-24T12:56:40.309Z
 contests:
   - at: 2026-12-02T00:41:35.998Z
     type: devpost-auto
@@ -562,9 +562,9 @@ contests:
     prizeHint: 35785
     submitUrl: https://volthacks.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-23T12:52:14.649Z
+  lastWatch: 2026-12-24T12:56:40.309Z
   source: devpost-auto+manual
-  added: 39
+  added: 38
   updated: 6
-  scanned: 51
+  scanned: 50
   kept: 40
