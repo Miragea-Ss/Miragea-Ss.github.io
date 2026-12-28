@@ -11,7 +11,6 @@ EX_Her / Miragea — HSP perception, art × words, AI × cosmos × fantasy, musi
 - /eliora/atelier/en/ /ja/ /zh/ — Layer 3: Cosmic Atelier (tri-regional editorial products, not translations)
 - /[lang]/ex/[slug]/ — EX routes built from public X fragments
 - /eliora/infinite-canvas.html — Miragea · Eliora web canvas (board + image upload in-browser; llama.cpp/ComfyUI on local PC)
-- /eliora/operator-canvas.html — Local operator variant for llama.cpp + ComfyUI
 - /eliora/media-vault/ — Miragea video portrait: creator identity, archive themes, sites, and published GeekSpell videos in EN / JP / ZH
 - Home “living systems” gate: Infinite Canvas · Miragea Video Portrait · GeekSpell (MirageArchiveHome)
 - /zh/geekspell/ — GeekSpell Studio (极客魔咒工作室): ZH AI literacy series; Bilibili space 1321407655

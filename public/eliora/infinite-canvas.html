@@ -1694,7 +1694,7 @@
           <button id="cmdPaletteBtn" type="button" data-i18n="cmdPaletteBtn" data-i18n-title="cmdPaletteTitle" title="Command palette (Ctrl+K)">⌘K</button>
           <button id="openHelp" type="button" data-i18n="helpBtn" data-i18n-title="helpTitle" title="Shortcuts &amp; help (?)">Help</button>
           <a class="tool-link" id="openComfyTop" href="http://127.0.0.1:8188/" target="_blank" rel="noreferrer" data-i18n="openComfy" data-i18n-title="openComfyTitle" title="Open ComfyUI">ComfyUI</a>
-          <a class="tool-link" href="/eliora/downloads/Eliora-Infinite-Canvas-Local-Kit-2026-08-06.zip" download data-i18n="downloadLocalKit" data-i18n-title="downloadLocalKitTitle" title="Download the one-click local kit">Local Kit</a>
+          <a class="tool-link" href="/eliora/atelier/en/contact/" data-i18n="downloadLocalKit" data-i18n-title="downloadLocalKitTitle" title="Request the Local Kit via consultation">Local Kit</a>
           <a class="tool-link" id="openVaultTop" href="/eliora/media-vault/?lang=en" data-i18n="openVault" data-i18n-title="openVaultTitle" title="Open Media Vault">Vault</a>
           <a class="tool-link" href="/eliora/index.html" data-i18n="backEliora" data-i18n-title="backElioraTitle" title="Back to Eliora">Eliora</a>
           <a class="tool-link" href="/" data-i18n="backMiragea" data-i18n-title="backMirageaTitle" title="Back to Miragea">Miragea</a>
@@ -2549,7 +2549,7 @@
           importTitle: 'Import JSON',
           openComfyTitle: 'Open ComfyUI',
           downloadLocalKit: 'Local Kit',
-          downloadLocalKitTitle: 'Download the one-click local kit',
+          downloadLocalKitTitle: 'Request the Local Kit via consultation',
           openVault: 'Vault',
           openVaultTitle: 'Open Eliora Media Vault',
           helpBtn: 'Guide',
@@ -2934,7 +2934,7 @@
           importTitle: 'JSON を読み込み',
           openComfyTitle: 'ComfyUI を開く',
           downloadLocalKit: 'ローカルKit',
-          downloadLocalKitTitle: 'ワンクリック・ローカルKitをダウンロード',
+          downloadLocalKitTitle: 'ローカルKitの導入相談へ',
           openVault: 'Vault',
           openVaultTitle: 'Eliora Media Vault を開く',
           helpBtn: '使い方',
@@ -3876,7 +3876,7 @@
       let workflowItems = [];
       let selectedWorkflowId = '';
       let objectInfoCache = null;
-      const ELIORA_DEFAULT_WORKFLOW_URL = '/eliora/workflows/boogu-edit-0709.json';
+      const ELIORA_DEFAULT_WORKFLOW_URL = '/eliora/skills/free/MOSS-Stage1_Workflow_free_sample.json';
       const BUILTIN_COMFY_NODES = new Set([
         'UNETLoader', 'CLIPLoader', 'DualCLIPLoader', 'VAELoader', 'LoadImage', 'CLIPTextEncode',
         'ConditioningZeroOut', 'EmptyLatentImage', 'VAEEncode', 'VAEDecode', 'KSampler', 'SaveImage',
@@ -4851,7 +4851,7 @@
         { x: -120, y: -80, kind: 'Workflow', title: 'AI Service Flow', text: 'Collect signal -> structure prompt -> generate asset -> review -> publish -> archive.', tagText: 'AI,Service', color: 'cyan' },
         { x: 300, y: -170, kind: 'Product', title: 'Digital Product', text: '3DCG assets, prompt packs, templates, courses, consulting routes.', tagText: 'Market', color: 'amber' },
         { x: -320, y: 190, kind: 'Prompt', title: 'llama.cpp Prompt Memory', text: 'Keep reusable roles, constraints, evaluation notes, and local model style rules here.', tagText: 'llama.cpp,Prompt', color: 'green' },
-        { x: 150, y: 210, kind: 'Image', title: 'Visual Reference', text: 'Use this as a visual source card for Eliora or Miragea.', tagText: 'Visual', color: 'rose', url: './assets/images/miragea.png' },
+        { x: 150, y: 210, kind: 'Image', title: 'Visual Reference', text: 'Use this as a visual source card for Eliora or Miragea.', tagText: 'Visual', color: 'rose', url: './assets/images/miragea.webp' },
       ];
       function freshBoard() {
         nodes = seedNodes.map((n) => ({ ...n, id: uid(), tags: tags(n.tagText) }));
@@ -8455,40 +8455,8 @@
         return /TextEncodeBooguEdit/i.test(text) && /boogu_image_edit/i.test(text);
       }
       async function loadDefaultBooguWorkflow() {
-        try {
-          const urls = [
-            ELIORA_DEFAULT_WORKFLOW_URL,
-            './boogu-edit-0709.json',
-            'boogu-edit-0709.json',
-          ];
-          let text = '';
-          let lastErr = '';
-          for (const url of urls) {
-            try {
-              const res = await fetch(`${url}?v=0709b`);
-              if (!res.ok) { lastErr = `HTTP ${res.status}`; continue; }
-              text = await res.text();
-              if (isOfficialBooguWorkflowText(text)) break;
-              lastErr = 'not boogu workflow';
-              text = '';
-            } catch (e) {
-              lastErr = e.message || String(e);
-            }
-          }
-          if (!text) throw new Error(lastErr || 'Boogu workflow fetch failed');
-          // Never ship baked CJK demo prompts — user types any language at run time
-          text = text.replace(/[\u3400-\u9FFF\uF900-\uFAFF]+/g, '');
-          $('comfyWorkflow').value = text;
-          try { updateStreetChrome(); } catch (_) {}
-          scheduleSave();
-          clearComfyStatusError();
-          $('comfyStatus').textContent = t('comfyStatusDefault');
-          logActivity('既定 Workflow: boogu-edit-0709.json を読み込みました', 'ok');
-          return true;
-        } catch (error) {
-          logActivity(`Boogu Workflow 読込失敗: ${error.message}`, 'warn');
-          return false;
-        }
+        logActivity('Production workflows are private local assets — import your local JSON or try the free MOSS Stage 1 sample.', 'warn');
+        return false;
       }
       async function ensureDefaultBooguWorkflow(force = false) {
         // Free JSON Infinite Canvas: never overwrite user's graph unless force (Edit street).
@@ -9749,11 +9717,14 @@
       }
       async function loadBuiltinWorkflows() {
         try {
-          const res = await fetch('/eliora/workflows/high-vram/manifest.json');
-          if (!res.ok) return;
-          const manifest = await res.json();
+          const publicSamples = [
+            {
+              file: '/eliora/skills/free/MOSS-Stage1_Workflow_free_sample.json',
+              title: { en: 'MOSS Stage 1 — Free Sample Workflow', ja: 'MOSS Stage 1（無料サンプル Workflow）' },
+            },
+          ];
           const lang = uiLang === 'ja' ? 'ja' : 'en';
-          for (const entry of manifest.workflows || []) {
+          for (const entry of publicSamples) {
             const path = entry.file;
             if (workflowItems.some((item) => item.path === path)) continue;
             const jsonRes = await fetch(path);
@@ -9776,15 +9747,14 @@
               builtin: true,
             });
           }
-          const defaultItem = workflowItems.find((item) => item.path?.includes('boogu-edit-0709'))
-            || workflowItems.find((item) => item.builtin);
+          const defaultItem = workflowItems.find((item) => item.builtin);
           if (!selectedWorkflowId && defaultItem) selectedWorkflowId = defaultItem.id;
           renderWorkflowList();
           if (workflowItems.length) {
-            $('workflowStats').textContent = `Loaded ${workflowItems.length} Eliora workflow(s) from site library. Select one to import or run locally.`;
+            $('workflowStats').textContent = `Loaded ${workflowItems.length} public sample workflow. Import your own ComfyUI JSON to run locally.`;
           }
         } catch (error) {
-          console.warn('Builtin workflows unavailable', error);
+          console.warn('Public sample workflow unavailable', error);
         }
       }
       function isBooguWorkflowActive() {

@@ -124,9 +124,9 @@ function classify(rel,bytes) {
   } else if (ext==='.jpg' || ext==='.jpeg') {
     check(bytes.readUInt16BE(0)===0xffd8 && bytes.readUInt16BE(bytes.length-2)===0xffd9
       && !/Exif\x00\x00|http:\/\/ns\.adobe\.com\/xap\/|workflow\x00|prompt\x00/i.test(bytes.toString('latin1')),'image-review')
-  } else if (['.wav','.mp4','.ico','.woff','.woff2','.ttf'].includes(ext)) {
-    const magic = {'.wav':'52494646','.mp4':'66747970','.ico':'00000100','.woff':'774f4646','.woff2':'774f4632','.ttf':'00010000'}
-    const start=ext==='.mp4' ? 4 : 0
+  } else if (['.wav','.mp4','.m4a','.ico','.woff','.woff2','.ttf'].includes(ext)) {
+    const magic = {'.wav':'52494646','.mp4':'66747970','.m4a':'66747970','.ico':'00000100','.woff':'774f4646','.woff2':'774f4632','.ttf':'00010000'}
+    const start=(ext==='.mp4' || ext==='.m4a') ? 4 : 0
     check(bytes.toString('hex',start,start+4)===magic[ext],'binary-type')
   } else {
     check(rel==='CNAME' || /^\.(?:[cm]?js|css|html?|svg|xml|txt|json|md|yml|py|bat)$/.test(ext),'unsupported-type')

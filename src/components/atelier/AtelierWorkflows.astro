@@ -29,25 +29,25 @@ const ui = {
   en: {
     label: 'High-VRAM Workflow Pack',
     title: 'Production workflows — 48–96 GB class',
-    lead: 'Adapted from the author\'s ComfyUI library. Larger tiles, tiling off, PurgeVRAM bypassed. Local execution only — verify model paths.',
+    lead: 'Adapted from the author\'s ComfyUI library (larger tiles, tiling off, PurgeVRAM bypassed). Production JSON assets are shared via direct consultation and enterprise engagement.',
     vram: 'Min VRAM',
-    download: 'Download JSON',
+    download: 'Request Workflow Access',
     credit: 'Source',
   },
   ja: {
     label: '大容量VRAMワークフロー',
     title: '48–96 GB クラス · 制作ワークフロー',
-    lead: '作者のComfyUIライブラリを96GB向けに調整済み。タイル拡大・PurgeVRAMバイパス。ローカル実行のみ — モデルパスを要確認。',
+    lead: '作者のComfyUIライブラリを96GB向けに調整済み（タイル拡大・PurgeVRAMバイパス）。本番用ワークフローJSONは個別相談・導入契約にて提供しています。',
     vram: '最小VRAM',
-    download: 'JSONをダウンロード',
+    download: '導入・ワークフロー相談',
     credit: '出典',
   },
   zh: {
     label: '大容量 VRAM 工作流',
     title: '48–96 GB 级 · 生产工作流',
-    lead: '由作者 ComfyUI 库针对 96GB 显存调整。更大瓦片、关闭分块、绕过 PurgeVRAM。仅本地运行 — 请核对模型路径。',
+    lead: '由作者 ComfyUI 库针对 96GB 显存调整（更大瓦片、关闭分块、绕过 PurgeVRAM）。生产级工作流 JSON 仅通过项目咨询与企业合作提供。',
     vram: '最低显存',
-    download: '下载 JSON',
+    download: '咨询获取工作流',
     credit: '来源',
   },
 }[lang];
@@ -58,7 +58,7 @@ const ui = {
   <h2 class="section-title">{ui.title}</h2>
   <p style="color:var(--muted);font-size:0.88rem;max-width:62ch;margin:-8px 0 20px">{ui.lead}</p>
   <p style="font-family:'IBM Plex Mono',monospace;font-size:0.72rem;color:var(--sapphire);margin-bottom:20px">
-    {manifest.targetVram} · {manifest.workflows.length} files
+    {manifest.targetVram} · {manifest.workflows.length} profiles
   </p>
   <div class="works-grid">
     {
@@ -76,8 +76,7 @@ const ui = {
             <a
               class="btn btn-primary"
               style="margin-top:14px;display:inline-flex"
-              href={wf.file}
-              download
+              href={`/eliora/atelier/${lang}/contact/`}
             >
               {ui.download}
             </a>

@@ -14,9 +14,9 @@ const thoughtHref = post.id.includes('/')
 // === アートロジック ===
 const glowColor = post.data.confidence > 80 ? 'shadow-rose-900/60' : 'shadow-cyan-900/40';
 const borderColor = post.data.confidence > 80 ? 'border-rose-500/30' : 'border-cyan-500/30';
-const cardCover = post.data.cover === '/images/S01.png'
+const cardCover = (post.data.cover === '/images/S01.png' || post.data.cover === '/images/S01.webp')
   ? '/images/S01-card.webp'
-  : post.data.cover === '/images/ERK_.png'
+  : (post.data.cover === '/images/ERK_.png' || post.data.cover === '/images/ERK_.webp')
     ? '/images/ERK-card.webp'
     : post.data.cover;
 ---

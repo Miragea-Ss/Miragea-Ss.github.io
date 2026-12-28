@@ -218,3 +218,12 @@ test('CLI cannot silently enroll, overwrite or log a private path or payload',t=
   assert.equal(rejected.status,1)
   assert.doesNotMatch(rejected.stdout+rejected.stderr,/private-marker|payload-marker/)
 })
+
+test('M4A audio passes with ftyp container header and fails closed when truncated', t => {
+  const { root, write } = fixture(t)
+  write('dist/music/sample.m4a', Buffer.concat([Buffer.from('00000018667479704d344120', 'hex'), Buffer.alloc(16)]))
+  const policy = candidate(root)
+  assert.equal(inspect(root, policy).blocked, 0)
+  write('dist/music/bad.m4a', Buffer.from('not-m4a'))
+  assert.throws(() => candidate(root))
+})

@@ -1,7 +1,7 @@
 ---
 title: "The Fusion　Vol.01👇💤🎧🎶🎵🎶"
 atmosphere: "We fall together into sleep"
-cover: "/images/S01.png"
+cover: "/images/S01.webp"
 intuitionDate: 2025-12-28
 confidence: 100
 topics: ["HSP", "Love", "AI Diagnosis", "Origin", "Sensory Processing"]
@@ -73,4 +73,4 @@ The pull that brings
 
 <br>![your nightly crave](/images/sky.jpg)<br><br>
 
-<audio controls src="/music/The Fusion　Vol.01.wav" class="w-full mt-4"></audio><br><br>
+<audio controls src="/music/The_Fusion_Vol01.m4a" class="w-full mt-4"></audio><br><br>
