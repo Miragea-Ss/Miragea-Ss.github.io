@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "files": [
+    "404.html",
+    "_astro/ClientRouter.astro_astro_type_script_index_0_lang.QW52Ox2j.js",
+    "_astro/index.CHAH2zEF.css",
+    "_astro/index.Cam4H4KO.css",
+    "_astro/index.DpkIGGdS.css",
+    "_astro/index.RFzq69Wt.css",
+    "_astro/index.Yx8cJywj.css",
+    "_astro/index.opozcxBj.css",
+    "admin/config.yml",
+    "assets/brand/brand-glow.css",
+    "assets/brand/eliora-logo-256.webp",
+    "assets/brand/eliora-logo-orb.png",
+    "assets/brand/eliora-logo-transparent.png",
+    "assets/brand/eliora-logo.png",
+    "assets/brand/eliora-logo.svg",
+    "assets/brand/miragea-logo-256.webp",
+    "assets/brand/miragea-logo-orb.png",
+    "assets/brand/miragea-logo-transparent.png",
+    "assets/brand/miragea-logo.png",
+    "assets/brand/miragea-logo.svg",
+    "assets/fonts/discovery/ibmplexmono-OFL.txt",
+    "assets/fonts/discovery/ibmplexsans-OFL.txt",
+    "assets/fonts/discovery/noto-OFL.txt",
+    "assets/fonts/discovery/noto-sans-sc-license.txt",
+    "assets/fonts/discovery/noto-sans-sc.woff",
+    "assets/fonts/discovery/noto-serif-sc-license.txt",
+    "assets/fonts/discovery/noto-serif-sc.woff",
+    "assets/fonts/discovery/playfair-500.ttf",
+    "assets/fonts/discovery/playfair-700.ttf",
+    "assets/fonts/discovery/playfair-italic-500.ttf",
+    "assets/fonts/discovery/playfairdisplay-OFL.txt",
+    "assets/fonts/discovery/plex-mono-400.ttf",
+    "assets/fonts/discovery/plex-sans-400.ttf",
+    "assets/fonts/discovery/plex-sans-600.ttf",
+    "assets/fonts/discovery/source-serif-400.ttf",
+    "assets/fonts/discovery/sourceserif4-OFL.txt",
+    "assets/identity/miragea-x-banner.jpg",
+    "assets/identity/miragea-x-profile.jpg",
+    "eliora/START-ELIORA-CANVAS.bat",
+    "eliora/archive-mirror.html",
+    "eliora/assets/images/gl-s6.png",
+    "eliora/assets/images/gl_bk_cin-car.png",
+    "eliora/assets/images/klein_00003_.png",
+    "eliora/assets/images/klein_00004_.png",
+    "eliora/assets/images/klein_a2r_ (2).png",
+    "eliora/assets/images/klein_a2r_ (3).png",
+    "eliora/assets/images/klein_a2r_ (4).png",
+    "eliora/assets/images/klein_a2r_ (5).png",
+    "eliora/assets/images/miragea-portrait.webp",
+    "eliora/assets/images/miragea.png",
+    "eliora/assets/json/Flux2-Klein_ex_bk.json",
+    "eliora/assets/json/S2V.png",
+    "eliora/assets/json/Z-image_mix.json",
+    "eliora/assets/json/big_hea.json",
+    "eliora/assets/json/seed_VR2.json",
+    "eliora/atelier/assets/css/atelier.css",
+    "eliora/atelier/assets/img/services/build-main.webp",
+    "eliora/atelier/assets/img/services/build-sub.webp",
+    "eliora/atelier/assets/img/services/en/build-main.webp",
+    "eliora/atelier/assets/img/services/en/build-sub.webp",
+    "eliora/atelier/assets/img/services/en/poc-main.webp",
+    "eliora/atelier/assets/img/services/en/poc-sub.webp",
+    "eliora/atelier/assets/img/services/en/shindan-main.webp",
+    "eliora/atelier/assets/img/services/en/shindan-sub.webp",
+    "eliora/atelier/assets/img/services/poc-main.webp",
+    "eliora/atelier/assets/img/services/poc-sub.webp",
+    "eliora/atelier/assets/img/services/shindan-main.webp",
+    "eliora/atelier/assets/img/services/shindan-sub.webp",
+    "eliora/atelier/assets/img/services/zh/build-main.webp",
+    "eliora/atelier/assets/img/services/zh/build-sub.webp",
+    "eliora/atelier/assets/img/services/zh/poc-main.webp",
+    "eliora/atelier/assets/img/services/zh/poc-sub.webp",
+    "eliora/atelier/assets/img/services/zh/shindan-main.webp",
+    "eliora/atelier/assets/img/services/zh/shindan-sub.webp",
+    "eliora/atelier/assets/js/site.js",
+    "eliora/atelier/data/agents/status.json",
+    "eliora/atelier/en/atelier/index.html",
+    "eliora/atelier/en/contact/index.html",
+    "eliora/atelier/en/index.html",
+    "eliora/atelier/en/services/index.html",
+    "eliora/atelier/index.html",
+    "eliora/atelier/ja/atelier/index.html",
+    "eliora/atelier/ja/contact/index.html",
+    "eliora/atelier/ja/index.html",
+    "eliora/atelier/ja/services/index.html",
+    "eliora/atelier/zh/atelier/index.html",
+    "eliora/atelier/zh/contact/index.html",
+    "eliora/atelier/zh/index.html",
+    "eliora/atelier/zh/services/index.html",
+    "eliora/css/styles.css",
+    "eliora/discovery/en/index.html",
+    "eliora/discovery/index.html",
+    "eliora/discovery/ja/index.html",
+    "eliora/discovery/ja/scan/index.html",
+    "eliora/discovery/scan/index.html",
+    "eliora/discovery/zh/index.html",
+    "eliora/discovery/zh/scan/index.html",
+    "eliora/downloads/Eliora-Infinite-Canvas-Local-Kit-2026-08-06.zip",
+    "eliora/eliora-comfy-bridge.py",
+    "eliora/index.html",
+    "eliora/infinite-canvas.html",
+    "eliora/infinite-canvas/index.html",
+    "eliora/ipfs-mirror/index.html",
+    "eliora/js/i18n.js",
+    "eliora/js/main.js",
+    "eliora/media-vault/app.js",
+    "eliora/media-vault/b2-proof.json",
+    "eliora/media-vault/demo.mp4",
+    "eliora/media-vault/en/index.html",
+    "eliora/media-vault/index.html",
+    "eliora/media-vault/ja/index.html",
+    "eliora/media-vault/sample_asset.png",
+    "eliora/media-vault/sample_catalog.json",
+    "eliora/media-vault/sample_manifest.json",
+    "eliora/media-vault/styles.css",
+    "eliora/media-vault/vault_asset_02.png",
+    "eliora/media-vault/vault_asset_03.png",
+    "eliora/media-vault/vault_manifest_02.json",
+    "eliora/media-vault/vault_manifest_03.json",
+    "eliora/media-vault/zh/index.html",
+    "eliora/operator-canvas.html",
+    "eliora/perception.html",
+    "eliora/skills/free/MOSS-Stage1_Workflow_free_sample.json",
+    "eliora/skills/free/README_free.md",
+    "eliora/skills/free/layout-preview.png",
+    "eliora/skills/index.html",
+    "eliora/skills/reveal.js",
+    "eliora/skills/samples/pair01_mode01.webp",
+    "eliora/skills/samples/pair01_mode01_s.webp",
+    "eliora/skills/samples/pair01_mode02.webp",
+    "eliora/skills/samples/pair01_mode02_s.webp",
+    "eliora/skills/samples/pair02_mode01.webp",
+    "eliora/skills/samples/pair02_mode01_s.webp",
+    "eliora/skills/samples/pair02_mode02.webp",
+    "eliora/skills/samples/pair02_mode02_s.webp",
+    "eliora/skills/samples/pair03_mode01.webp",
+    "eliora/skills/samples/pair03_mode01_s.webp",
+    "eliora/skills/samples/pair03_mode02.webp",
+    "eliora/skills/samples/pair03_mode02_s.webp",
+    "eliora/skills/samples/pair04_mode01.webp",
+    "eliora/skills/samples/pair04_mode01_s.webp",
+    "eliora/skills/samples/pair04_mode02.webp",
+    "eliora/skills/samples/pair04_mode02_s.webp",
+    "eliora/skills/samples/pair05_mode01.webp",
+    "eliora/skills/samples/pair05_mode01_s.webp",
+    "eliora/skills/samples/pair05_mode02.webp",
+    "eliora/skills/samples/pair05_mode02_s.webp",
+    "eliora/sources/miragea-archive-complete.html",
+    "eliora/start-eliora-bridge.bat",
+    "eliora/start-eliora-work.bat",
+    "eliora/workflows/boogu-edit-0709.json",
+    "eliora/workflows/high-vram/dual-sampler-upscale-hivram.json",
+    "eliora/workflows/high-vram/flux2-klein-edit-hivram.json",
+    "eliora/workflows/high-vram/flux2-klein-t2i-portrait-hivram.json",
+    "eliora/workflows/high-vram/manifest.json",
+    "eliora/workflows/high-vram/seedvr2-upscale-hivram.json",
+    "eliora/workflows/high-vram/wan22-i2v-14b-hivram.json",
+    "en/ex/example/index.html",
+    "en/ex/exchange/index.html",
+    "en/ex/excitation/index.html",
+    "en/ex/execution/index.html",
+    "en/ex/experience/index.html",
+    "en/ex/express/index.html",
+    "en/ex/extra/index.html",
+    "en/ex/extreme/index.html",
+    "en/geekspell/ep01-codex-language/index.html",
+    "en/geekspell/ep02-grok45/index.html",
+    "en/geekspell/ep03-agent-command/index.html",
+    "en/geekspell/ep04-scope-split/index.html",
+    "en/geekspell/ep05-acceptance-loop/index.html",
+    "en/geekspell/ep06-agent-team/index.html",
+    "en/geekspell/ep07-skill-workflow/index.html",
+    "en/geekspell/ep08-brief-delivery/index.html",
+    "en/geekspell/ep09-permissions-sandbox/index.html",
+    "en/geekspell/index.html",
+    "en/index.html",
+    "en/mirror/index.html",
+    "en/thoughts/2025-01-01-new-year/index.html",
+    "en/thoughts/first-intuition/index.html",
+    "favicon.ico",
+    "favicon.svg",
+    "images/ERK-card.webp",
+    "images/ERK_.png",
+    "images/S01-card.webp",
+    "images/S01.png",
+    "images/sky.jpg",
+    "images/sunset.png",
+    "index.html",
+    "ja/ex/example/index.html",
+    "ja/ex/exchange/index.html",
+    "ja/ex/excitation/index.html",
+    "ja/ex/execution/index.html",
+    "ja/ex/experience/index.html",
+    "ja/ex/express/index.html",
+    "ja/ex/extra/index.html",
+    "ja/ex/extreme/index.html",
+    "ja/geekspell/ep01-codex-language/index.html",
+    "ja/geekspell/ep02-grok45/index.html",
+    "ja/geekspell/ep03-agent-command/index.html",
+    "ja/geekspell/ep04-scope-split/index.html",
+    "ja/geekspell/ep05-acceptance-loop/index.html",
+    "ja/geekspell/ep06-agent-team/index.html",
+    "ja/geekspell/ep07-skill-workflow/index.html",
+    "ja/geekspell/ep08-brief-delivery/index.html",
+    "ja/geekspell/ep09-permissions-sandbox/index.html",
+    "ja/geekspell/index.html",
+    "ja/index.html",
+    "ja/mirror/index.html",
+    "ja/thoughts/2025-01-01-new-year/index.html",
+    "ja/thoughts/first-intuition/index.html",
+    "llms.txt",
+    "music/If_this_lullaby.WAV",
+    "music/The Fusion　Vol.01.wav",
+    "robots.txt",
+    "sitemap.xml",
+    "thoughts/2025-01-01-new-year/index.html",
+    "thoughts/builder/first-intuition/index.html",
+    "thoughts/creator/first-intuition/index.html",
+    "thoughts/dreamer/first-intuition/index.html",
+    "thoughts/first-intuition/index.html",
+    "thoughts/index.html",
+    "thoughts/observer/first-intuition/index.html",
+    "videos/S001.mp4",
+    "videos/vision.mp4",
+    "zh/ex/example/index.html",
+    "zh/ex/exchange/index.html",
+    "zh/ex/excitation/index.html",
+    "zh/ex/execution/index.html",
+    "zh/ex/experience/index.html",
+    "zh/ex/express/index.html",
+    "zh/ex/extra/index.html",
+    "zh/ex/extreme/index.html",
+    "zh/geekspell/ep01-codex-language/index.html",
+    "zh/geekspell/ep02-grok45/index.html",
+    "zh/geekspell/ep03-agent-command/index.html",
+    "zh/geekspell/ep04-scope-split/index.html",
+    "zh/geekspell/ep06-agent-team/index.html",
+    "zh/geekspell/ep07-skill-workflow/index.html",
+    "zh/geekspell/ep08-brief-delivery/index.html",
+    "zh/geekspell/ep09-permissions-sandbox/index.html",
+    "zh/geekspell/index.html",
+    "zh/index.html",
+    "zh/mirror/index.html",
+    "zh/thoughts/2025-01-01-new-year/index.html",
+    "zh/thoughts/first-intuition/index.html"
+  ],
+  "exceptions": [
+    {
+      "path": "eliora/START-ELIORA-CANVAS.bat",
+      "reason": "legacy-kit-script",
+      "sha256": [
+        "2cee08f23e6994e0593822a1de1f073cda7326c4ea0ac0988c66af7a9c580f72",
+        "51653c13b70968ce23ed255689c014fecf9136938008ad26567d31084db967bb"
+      ]
+    },
+    {
+      "path": "eliora/assets/json/Flux2-Klein_ex_bk.json",
+      "reason": "public-data",
+      "sha256": [
+        "380868e7f7246e57a6697ee4102d0a43c94d390b6a6eb3f2456db73a948cfb2a",
+        "cac865818c22c30a34f051d0c9dd268b4d038c5bdec850c8502942f75a6e32f8"
+      ]
+    },
+    {
+      "path": "eliora/assets/json/S2V.png",
+      "reason": "legacy-image",
+      "sha256": [
+        "e78db8a57e3a9aed2e4d26eef205d9179dc26c159287f628e6ac2bbeb6bebfa5"
+      ]
+    },
+    {
+      "path": "eliora/assets/json/Z-image_mix.json",
+      "reason": "public-data",
+      "sha256": [
+        "5ff6f4e1b0e5dc05dcde3f3f7c54096851065640ace5a04b8d75f614331b9bdd",
+        "dd25b5520b61dbfd45f0459d374c9a37017e9b6d4c70ce8c4cf2f9fd43a3971d"
+      ]
+    },
+    {
+      "path": "eliora/assets/json/big_hea.json",
+      "reason": "public-data",
+      "sha256": [
+        "567ff04ad09196b4da89c6b5596416850b443cd45831307e5c193742142e404f",
+        "8fb04c48434c348a91cd54f12932f15270a409126c9fe5937fb5c7a6c3b1df7a"
+      ]
+    },
+    {
+      "path": "eliora/assets/json/seed_VR2.json",
+      "reason": "legacy-json-nul",
+      "sha256": [
+        "e8cd2372edf98067cb3c73dbcaa45cafebfe9a086d9f549ee64c0049863ab191"
+      ]
+    },
+    {
+      "path": "eliora/downloads/Eliora-Infinite-Canvas-Local-Kit-2026-08-06.zip",
+      "reason": "legacy-kit-zip",
+      "sha256": [
+        "3e0eb0b66facf072f57b7440a9026aeab24421f3d6d0ad804a1155aa907df658"
+      ]
+    },
+    {
+      "path": "eliora/eliora-comfy-bridge.py",
+      "reason": "legacy-kit-script",
+      "sha256": [
+        "2a32182aee92d3e3222ab2bfa9b4d991c1396f36bcd7d0798d308ff284ecba53",
+        "8df82110975d6e351d70b55f408054807dd41162695c868e794a994504c9b375"
+      ]
+    },
+    {
+      "path": "eliora/media-vault/b2-proof.json",
+      "reason": "public-data",
+      "sha256": [
+        "43d65b35c938252dabd4c7c18e1bdb3f05bfc8b58c4982c3823636a3b1307b74",
+        "4cb5524307399c938acf751dbf35511052b840b653107933ed205caf6907c41a"
+      ]
+    },
+    {
+      "path": "eliora/media-vault/sample_asset.png",
+      "reason": "legacy-image",
+      "sha256": [
+        "a2674f5cbf543ee287bb5c737c1ffa61f6c913cb358f1687d8425b329c01aeff"
+      ]
+    },
+    {
+      "path": "eliora/media-vault/sample_catalog.json",
+      "reason": "public-data",
+      "sha256": [
+        "29db41ec324535d070965ab94cc6c46a90edfa40c14c2720a8d87a9c79934f54",
+        "63ced1ea8efdd5fed945223fbc1c5c1661fd844d62b874faaf00b8a6a2b14abd"
+      ]
+    },
+    {
+      "path": "eliora/media-vault/sample_manifest.json",
+      "reason": "public-data",
+      "sha256": [
+        "cd32a2174748a79f8a44940938315c671513ac6cc051767f09dab5d99500d98f",
+        "e60c9e78aab1953b855b9d98da878edeb6dd698791ffd21aa728b138b0c4e086"
+      ]
+    },
+    {
+      "path": "eliora/media-vault/vault_asset_02.png",
+      "reason": "legacy-image",
+      "sha256": [
+        "cc58f79d7289d186dd4f1a72b42fb55768d0f302e93f35148cce8a7b9b3dd021"
+      ]
+    },
+    {
+      "path": "eliora/media-vault/vault_asset_03.png",
+      "reason": "legacy-image",
+      "sha256": [
+        "dc97affc10ea6dc101426f044174fee8509c0de5a679bd309b74261d02a3a9bb"
+      ]
+    },
+    {
+      "path": "eliora/media-vault/vault_manifest_02.json",
+      "reason": "public-data",
+      "sha256": [
+        "690b8dde0803ef5582faab805d1632a22761dde053b53d1129f6b0f30b6c4e9f",
+        "cff242a35488fe2081d1f6355d1addb9bfade3f75d00afda7b779edbbee5c9cc"
+      ]
+    },
+    {
+      "path": "eliora/media-vault/vault_manifest_03.json",
+      "reason": "public-data",
+      "sha256": [
+        "1b097d71116e85a99e28d7b393b3c9e29893a1f1ab7c769cf4680aad48d50d63",
+        "8215dc8dbc547f324d365f4aff913228208b83b144755b9c763020b58a152e91"
+      ]
+    },
+    {
+      "path": "eliora/skills/free/MOSS-Stage1_Workflow_free_sample.json",
+      "reason": "public-data",
+      "sha256": [
+        "04c41b4ae30080dc38caab8a1f6c04910d9055ae61d3036871c280bd74acd44d",
+        "a385f64a4cbf218dab1fe65bb4fa8c179406aa04aad0b8e6baf03ab81605d9f1"
+      ]
+    },
+    {
+      "path": "eliora/start-eliora-bridge.bat",
+      "reason": "legacy-kit-script",
+      "sha256": [
+        "2d45fe4b0911ee0b07684c9979f8df6a3642d89c97f6e30cd44b278f38d64c16",
+        "f8df3034e254942d3375900d28aac67df0af3416e55f7fdeb553bf39d5d0d56f"
+      ]
+    },
+    {
+      "path": "eliora/start-eliora-work.bat",
+      "reason": "legacy-kit-script",
+      "sha256": [
+        "9cbbc746241847e78f497f82615c6d7d78eb3fcf6925555d8fbd281d55c7e158",
+        "f33d179ea5b3bd25bbf599f8cd58f54661fd3e91a78ac92413f837f482fe93e3"
+      ]
+    },
+    {
+      "path": "eliora/workflows/boogu-edit-0709.json",
+      "reason": "public-data",
+      "sha256": [
+        "31dad2ff1a6b8e9b7462f3b2d40215d737685c7d8a0024fad73790a5021aa945",
+        "6dc1a2102a8b74e02020310b6dc127d44260eb2e7392fd2a75c0077ef9390cdb"
+      ]
+    },
+    {
+      "path": "eliora/workflows/high-vram/dual-sampler-upscale-hivram.json",
+      "reason": "public-data",
+      "sha256": [
+        "9573adb1a110612d6876326d9960a6eefa541155cf21de4d857a2affaac86031",
+        "ca554be29a115b0175283519a7ec8a4587d1a2e1f86653a83502c48d9e8fb501"
+      ]
+    },
+    {
+      "path": "eliora/workflows/high-vram/flux2-klein-edit-hivram.json",
+      "reason": "public-data",
+      "sha256": [
+        "96fee9eb3b711d3e886dee1a0e63b11310226bdd041a0efef9c581233a628e49",
+        "c6c7fc8bc0068df52896aaa4bf644b959a9047651322b62a1faae1b7c6c227b6"
+      ]
+    },
+    {
+      "path": "eliora/workflows/high-vram/flux2-klein-t2i-portrait-hivram.json",
+      "reason": "public-data",
+      "sha256": [
+        "76c5a897479f63a1a0905ba442e187740ae5d47fe3f90e7fbc879c54fea2a697",
+        "da0cb4fffcc64c070c521f808853a137438150de8ae3925a319b0290e826742b"
+      ]
+    },
+    {
+      "path": "eliora/workflows/high-vram/manifest.json",
+      "reason": "public-data",
+      "sha256": [
+        "366fd2bd9f2735690253c71d18f73ee4090c10318572731f8bf1a64929c5b858",
+        "834513100c64605436ea67fad00d086c53c3dbec77e1154a5aa001e7401f68ac"
+      ]
+    },
+    {
+      "path": "eliora/workflows/high-vram/seedvr2-upscale-hivram.json",
+      "reason": "public-data",
+      "sha256": [
+        "7070ca094cb90d408aac3709c1553a6157c165f27957345e9d0f9d85ab9d1b97",
+        "98937171661c17232e0e7c4f4eea9c6e8d7012d9302365b4529b65692c75f8e6"
+      ]
+    },
+    {
+      "path": "eliora/workflows/high-vram/wan22-i2v-14b-hivram.json",
+      "reason": "public-data",
+      "sha256": [
+        "1d32bcb9b9e118cf7934c70e460395868454493b252c71adecc0bc4bc96ff170",
+        "ae8d55c030223470462f28a29785bd159550c6650f3786716dfe7c3ec82a21ae"
+      ]
+    },
+    {
+      "path": "images/sky.jpg",
+      "reason": "legacy-jpeg-metadata",
+      "sha256": [
+        "d441004518655b2c796085f31c70687991fa3a77f76127c1b3feb6bada6fd114"
+      ]
+    },
+    {
+      "path": "videos/vision.mp4",
+      "reason": "legacy-video-empty",
+      "sha256": [
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      ]
+    }
+  ]
+}
