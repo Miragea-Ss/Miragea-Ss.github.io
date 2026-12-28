@@ -71,6 +71,6 @@ Where boundaries and shadows fade
 I feel your warmth before I see
 The pull that brings
 
-<br>![your nightly crave](/images/sky.jpg)<br><br>
+<br>![The Fusion Vol.01](/images/sky.jpg)<br><br>
 
-<audio controls src="/music/The_Fusion_Vol01.m4a" class="w-full mt-4"></audio><br><br>
+<audio controls preload="metadata" src="/music/The_Fusion_Vol01.m4a" class="w-full mt-4"></audio><br><br>

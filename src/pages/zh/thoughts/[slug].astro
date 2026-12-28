@@ -27,7 +27,21 @@ const englishOriginalHref = `/en/thoughts/${entry.id}/`;
   <main class="min-h-screen bg-black px-6 py-24 text-gray-200">
     <article class="mx-auto max-w-3xl">
       {entry.data.cover && (
-        <img src={entry.data.cover} alt={entry.data.title} class="mb-10 h-80 w-full rounded-2xl object-cover" />
+        entry.data.xUrl ? (
+          <a
+            href={entry.data.xUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group relative mb-10 block overflow-hidden rounded-2xl border border-white/15 transition hover:border-amber-300/45"
+          >
+            <img src={entry.data.cover} alt={entry.data.title} class="h-80 w-full rounded-2xl object-cover transition duration-500 group-hover:scale-[1.01]" />
+            <span class="pointer-events-none absolute bottom-4 right-4 inline-flex items-center gap-2 rounded-full border border-amber-200/40 bg-black/80 px-4 py-2 text-xs font-semibold tracking-wide text-amber-100 backdrop-blur-md transition group-hover:border-amber-200">
+              ▶ 在 X 观看视频与音乐 ↗
+            </span>
+          </a>
+        ) : (
+          <img src={entry.data.cover} alt={entry.data.title} class="mb-10 h-80 w-full rounded-2xl object-cover" />
+        )
       )}
       <h1 class="mb-4 text-4xl font-bold md:text-5xl">{entry.data.title}</h1>
       <div class="mb-10 flex flex-wrap gap-3 font-mono text-sm text-gray-500">
@@ -41,9 +55,21 @@ const englishOriginalHref = `/en/thoughts/${entry.id}/`;
           <p class="mt-4 leading-8">
             为避免在中文页面播放语言不一致的音频，本页不加载该音频和视频。你可以前往英文原版页面观看。
           </p>
-          <a href={englishOriginalHref} class="mt-6 inline-flex rounded-full border border-white/20 px-5 py-3 font-semibold text-white transition hover:border-white/45 hover:bg-white/[0.06]">
-            打开英文原版 →
-          </a>
+          <div class="mt-6 flex flex-wrap gap-3">
+            {entry.data.xUrl && (
+              <a
+                href={entry.data.xUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex rounded-full border border-amber-200/45 bg-amber-200/15 px-5 py-3 font-semibold text-amber-100 transition hover:border-amber-200 hover:bg-amber-200/25"
+              >
+                ▶ 在 X (@Miragea_S) 观看视频与音乐 ↗
+              </a>
+            )}
+            <a href={englishOriginalHref} class="inline-flex rounded-full border border-white/20 px-5 py-3 font-semibold text-white transition hover:border-white/45 hover:bg-white/[0.06]">
+              打开英文原版 →
+            </a>
+          </div>
         </section>
       ) : (
         <div class="space-y-6 leading-8 text-gray-300">

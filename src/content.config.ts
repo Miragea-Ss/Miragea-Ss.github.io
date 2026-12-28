@@ -8,6 +8,7 @@ const thoughts = defineCollection({
     title: z.string(),
     atmosphere: z.string(),
     cover: z.string().optional(),
+    xUrl: z.string().url().optional(),
     intuitionDate: z.coerce.date(),
     confidence: z.number().min(0).max(100),
     topics: z.array(z.string()),
