@@ -1,5 +1,5 @@
 # campaign-watcher — auto + manual verified
-# lastWatch: 2026-12-29T14:12:09.929Z
+# lastWatch: 2026-12-30T13:23:07.753Z
 contests:
   - at: 2026-12-02T00:41:35.998Z
     type: devpost-auto
@@ -108,10 +108,10 @@ contests:
       en: Dec 01 - 31, 2026
       ja: Dec 01 - 31, 2026
       zh: Dec 01 - 31, 2026
-    sourceNote: Devpost auto · prize~15000 · score 110 · Zyrelyx
+    sourceNote: Devpost auto · prize~14375 · score 110 · Zyrelyx
     auto: true
     joinScore: 110
-    prizeHint: 15000
+    prizeHint: 14375
     submitUrl: https://zyrelyx-global-ai-hackathon.devpost.com/challenges/start_a_submission
   - at: 2026-11-12T14:14:09.188Z
     type: devpost-auto
@@ -562,7 +562,7 @@ contests:
     prizeHint: 35785
     submitUrl: https://volthacks.devpost.com/challenges/start_a_submission
 meta:
-  lastWatch: 2026-12-29T14:12:09.929Z
+  lastWatch: 2026-12-30T13:23:07.753Z
   source: devpost-auto+manual
   added: 31
   updated: 5
